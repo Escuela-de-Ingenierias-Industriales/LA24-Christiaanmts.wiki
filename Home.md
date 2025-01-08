@@ -1,3 +1,67 @@
+# Introducción al Proyecto: Robot PIERO
+
+## Propósito General del Proyecto
+El robot **PIERO** es un proyecto diseñado para combinar tecnologías de hardware y software con el fin de crear un sistema móvil autónomo capaz de realizar tareas específicas. En su versión inicial, PIERO se especializa en el **esquive de obstáculos** mediante el uso de sensores de ultrasonido, actuadores y un controlador basado en la plataforma Arduino Mega 2560. 
+
+Este proyecto busca integrar diferentes disciplinas, como electrónica, mecánica y programación, para demostrar cómo un sistema de bajo costo puede resolver problemas prácticos y representar una base sólida para futuras expansiones.
+
+---
+
+## Objetivos del Proyecto
+
+### Objetivo General
+Diseñar, construir y programar un robot móvil que pueda desplazarse de manera autónoma en un entorno con obstáculos, detectándolos y esquivándolos de manera eficiente.
+
+### Objetivos Específicos
+1. **Diseñar la estructura física del robot**:
+   - Construir un chasis compacto y estable que soporte los componentes electrónicos y mecánicos.
+   - Incorporar una configuración de movimiento basada en dos ruedas motrices traseras y una rueda loca delantera.
+
+2. **Seleccionar e integrar los componentes electrónicos**:
+   - Implementar sensores de ultrasonido US-016 para detectar obstáculos.
+   - Utilizar un driver de motores L298N para controlar los motores DC.
+   - Diseñar el sistema de alimentación con baterías 18650 y un porta baterías.
+   - Incorporar un voltímetro para monitorizar el nivel de batería y un interruptor para encendido/apagado del sistema.
+
+3. **Programar y controlar el robot**:
+   - Utilizar MATLAB SIMULINK para diseñar y cargar los programas en la placa Arduino Mega 2560.
+   - Desarrollar algoritmos que permitan interpretar las lecturas de los sensores y controlar los motores para esquivar los obstáculos de manera eficiente.
+
+4. **Realizar pruebas y ajustes**:
+   - Validar la funcionalidad del robot en diferentes entornos y realizar ajustes en el hardware y software según sea necesario.
+
+---
+
+## Motivación del Proyecto
+El desarrollo del robot PIERO responde a la necesidad de crear sistemas inteligentes que puedan interactuar de manera autónoma con el entorno. Este proyecto representa una oportunidad para:
+
+- Aplicar conocimientos teóricos en un entorno práctico.
+- Aprender sobre integración de sensores, actuadores y plataformas de programación.
+- Desarrollar habilidades en el uso de herramientas como MATLAB SIMULINK y Arduino.
+- Sentar las bases para proyectos más complejos en robótica.
+
+---
+
+## Descripción General del Robot PIERO
+
+### Características Principales
+1. **Esquive de Obstáculos**:
+   El robot utiliza sensores de ultrasonido US-016 que le permiten medir la distancia a los objetos cercanos y tomar decisiones para esquivarlos. Este sistema es la base de su capacidad autónoma.
+
+2. **Movimiento Controlado**:
+   PIERO cuenta con dos motores DC conectados a ruedas traseras y controlados por un driver L298N, lo que le permite realizar giros precisos y avanzar o retroceder según las necesidades del entorno.
+
+3. **Alimentación Eléctrica**:
+   El sistema se alimenta mediante tres baterías 18650 conectadas a un porta baterías, proporcionando una fuente de energía confiable y de larga duración.
+
+4. **Monitorización y Control**:
+   El robot incluye un interruptor para encender/apagar el sistema y un voltímetro para verificar el nivel de carga de las baterías, asegurando un funcionamiento seguro y eficiente.
+
+5. **Integración con Arduino y MATLAB SIMULINK**:
+   La programación del robot se realiza a través de MATLAB SIMULINK, permitiendo diseñar modelos de control avanzados que son cargados directamente en la placa Arduino Mega 2560.
+
+
+
 # CMRSegIndiv
 Aquí podrás encontrar el desarrollo semanal llevado a cabo para el funcionamiento del robor PIERO en la asignatura de Laboratorio de Robótica de la Universidad de Málaga. En este archivo README propio de GitHub encontrarás la planificación semanal establecida por Don Antonio José Muñoz Ramírez.
 Nuestro objetivo consiste en construir un robot utilizando un Arduino Mega 2560 con la capacidad de salir de una habitación siguiendo una ruta específica.
@@ -50,171 +114,705 @@ Para lograr estos objetivos, utilizaremos dicha placa como controlador principal
 
 # HARDWARE 
 
-En esta sección, proporcionaremos una descripción de los componentes clave del robot PIERO.
+En esta sección, se describirán los principales componentes electrónicos y mecánicos utilizados en la construcción del robot PIERO. Cada componente cumple un papel esencial en el funcionamiento del robot, y su selección se realizó teniendo en cuenta la funcionalidad, la disponibilidad y el costo.
+
+## 1. **Placa Controladora: Arduino Mega 2560**
+La placa Arduino Mega 2560 es el cerebro del robot PIERO. Esta placa permite la programación y el control de los diferentes componentes conectados a ella. 
+
+### Características:
+- Microcontrolador: ATmega2560.
+- Voltaje de operación: 5V.
+- 54 pines digitales de entrada/salida (15 PWM).
+- 16 entradas analógicas.
+- Conexión USB para programación.
+
+### Funciones en el Robot:
+- Procesa las señales de los sensores US-016.
+- Envía comandos al driver de motores L298N para controlar el movimiento.
+- Permite cargar programas desarrollados en MATLAB SIMULINK.
+
+### Conexiones:
+- Pines digitales D2, D3 y D4: Conectados a los sensores de ultrasonido US-016.
+- Pines digitales D8 y D9: Control de dirección del motor izquierdo mediante el L298N.
+- Pines digitales D10 y D11: Control de dirección del motor derecho mediante el L298N.
+- Pines PWM D5 y D6: Control de velocidad de los motores a través del L298N.
+- Entrada de 5V y GND: Alimentación directa desde el regulador del L298N.
+
+## 2. **Sensores de Ultrasonido: US-016**
+Estos sensores son esenciales para la detección de obstáculos. Funcionan emitiendo un pulso ultrasónico y midiendo el tiempo que tarda en regresar después de rebotar en un obstáculo.
+
+### Características:
+- Rango de detección: 2 cm a 4 m.
+- Precisión: +/- 0.3 cm.
+- Alimentación: 5V.
+
+### Funciones en el Robot:
+- Detectan la distancia de los objetos en su trayectoria.
+- Envían datos al Arduino para tomar decisiones de movimiento.
+
+### Conexiones:
+- Pin VCC: Conectado al pin de 5V del Arduino.
+- Pin GND: Conectado al GND del Arduino.
+- Pin TRIG: Conectado al pin D2 del Arduino.
+- Pin ECHO: Conectado al pin D3 del Arduino.
+
+## 3. **Driver de Motores: L298N**
+El driver L298N permite controlar los motores de corriente directa del robot PIERO. Su función principal es regular el flujo de corriente hacia los motores, permitiendo controlar tanto la velocidad como la dirección de rotación.
+
+### Características:
+- Voltaje de entrada: 5V a 35V.
+- Corriente de salida: Hasta 2A por canal.
+- Dos canales independientes para controlar dos motores.
+
+### Funciones en el Robot:
+- Permite al Arduino controlar la dirección de los motores.
+- Regula la velocidad de las ruedas traseras mediante señales PWM.
+
+### Conexiones:
+- Entrada de alimentación: Conectada al porta baterías (11.1V).
+- Salidas OUT1 y OUT2: Conectadas al motor izquierdo.
+- Salidas OUT3 y OUT4: Conectadas al motor derecho.
+- Pines de control IN1 e IN2: Conectados a los pines D8 y D9 del Arduino.
+- Pines de control IN3 e IN4: Conectados a los pines D10 y D11 del Arduino.
+- Pines ENA y ENB: Conectados a los pines PWM D5 y D6 del Arduino.
+
+## 4. **Baterías 18650 y Porta Baterías**
+Las baterías 18650 son una fuente de energía confiable y recargable que proporciona el voltaje necesario para alimentar tanto la placa Arduino como los motores y sensores.
+
+### Características:
+- Capacidad típica: 2200 mAh a 3500 mAh.
+- Voltaje nominal: 3.7V por celda.
+- Disposición: Tres baterías en serie para alcanzar un voltaje total de 11.1V.
+
+### Funciones en el Robot:
+- Alimentan el sistema completo, incluyendo motores, sensores y la placa Arduino.
+- Proporcionan energía constante para un funcionamiento continuo.
+
+### Conexiones:
+- Terminal positivo del porta baterías: Conectado a la entrada de alimentación del L298N.
+- Terminal negativo del porta baterías: Conectado al GND del L298N.
+
+## 5. **Voltímetro y Sistema de Conexión**
+El voltímetro es un componente adicional que permite monitorear en tiempo real el nivel de carga de las baterías, asegurando que el robot opere dentro de los límites seguros de energía.
+
+### Características:
+- Rango de medición: 0V a 30V.
+- Conexión sencilla mediante cables DuPont.
+
+### Funciones en el Robot:
+- Muestra el estado de la batería en todo momento.
+- Ayuda a prevenir fallos por batería baja.
+
+### Conexiones:
+- Terminal positivo: Conectado al terminal positivo del porta baterías.
+- Terminal negativo: Conectado al terminal negativo del porta baterías.
+
+Con esta descripción detallada de los componentes, se establece una visión clara de los elementos fundamentales que conforman el robot PIERO y su funcionamiento. El siguiente paso será documentar el ensamblaje y la programación del robot.
+
+# Montaje del Robot PIERO
+
+En esta sección se describirá el proceso paso a paso para ensamblar el robot PIERO. Este proceso incluye tanto la instalación de los componentes electrónicos como el montaje mecánico del chasis y las ruedas, especificando las conexiones detalladas de cada componente, incluyendo los puertos de la placa Arduino Mega 2560.
+
+## Paso 1: Preparación del Chasis
+1. Seleccione un chasis adecuado para alojar todos los componentes.
+2. Asegúrese de que el chasis tenga suficiente espacio para:
+   - Las baterías y el porta baterías.
+   - La placa Arduino Mega 2560.
+   - El driver L298N.
+   - El interruptor y el voltímetro.
+3. Coloque el chasis sobre una superficie plana y asegure una distribución equilibrada del peso.
+
+## Paso 2: Instalación de las Ruedas y Motores
+1. Fije las ruedas motrices traseras a los motores DC, asegurándose de que queden bien ajustadas.
+2. Conecte los motores al chasis utilizando tornillos y soportes.
+3. Instale la rueda loca delantera en la parte frontal del chasis para proporcionar estabilidad.
+
+## Paso 3: Montaje del Sistema de Alimentación
+1. Coloque el porta baterías en una posición central del chasis.
+2. Asegure las baterías 18650 dentro del porta baterías, respetando la polaridad indicada.
+3. Conecte los cables del porta baterías a la entrada de alimentación del driver L298N (pines de "+12V" y "GND").
+4. Conecte también los cables al voltímetro: el positivo al "+" del porta baterías y el negativo al "-".
+
+## Paso 4: Conexión de los Componentes Electrónicos
+1. Instale la placa Arduino Mega 2560 en el chasis utilizando tornillos o soportes.
+
+### Conexión de los Sensores US-016:
+   - Cada sensor debe conectarse de la siguiente manera:
+     - VCC: Al pin de 5V de la placa Arduino.
+     - GND: Al pin GND de la placa Arduino.
+     - Trig: A un pin digital configurado en el esquemático (por ejemplo, D6 para el sensor 1, D7 para el sensor 2). En mi caso pin 5.
+     - Echo: A otro pin digital (por ejemplo, D8 para el sensor 1, D9 para el sensor 2). EN mi caso pin 6.
+
+### Conexión del Driver L298N:
+   - Alimentación:
+     - "+12V": Conectado al porta baterías.
+     - "GND": Conectado al pin GND de la placa Arduino y al negativo del porta baterías.
+     - "5V": Usar este pin para alimentar componentes adicionales si es necesario.
+   - Control de motores:
+     - IN1: Conectar al pin digital D10 del Arduino.
+     - IN2: Conectar al pin digital D11 del Arduino.
+     - IN3: Conectar al pin digital D12 del Arduino.
+     - IN4: Conectar al pin digital D13 del Arduino.
+   - Salidas a motores:
+     - **OUT1 y OUT2:**
+       - Conecte los cables de salida OUT1 y OUT2 a los terminales del primer motor (motor izquierdo).
+       - Asegúrese de que la polaridad sea correcta para que el motor gire en la dirección esperada.
+       - Si el motor gira en sentido contrario, intercambie los cables en los terminales del motor.
+     - **OUT3 y OUT4:**
+       - Conecte los cables de salida OUT3 y OUT4 a los terminales del segundo motor (motor derecho).
+       - Verifique también la polaridad para asegurar la dirección correcta del giro del motor derecho.
+
+### Conexión del Voltímetro:
+   - El positivo del voltímetro al lado positivo del porta baterías.
+   - El negativo al lado negativo del porta baterías.
+
+## Paso 5: Instalación del Interruptor
+1. Coloque el interruptor en un lugar accesible del chasis.
+2. **Conexión del interruptor en serie:**
+   - Ubique el cable positivo que sale del porta baterías hacia el driver L298N.
+   - **Corte el cable positivo**: Use tijeras o pelacables para dividir el cable positivo en dos extremos separados.
+   - **Prepare los extremos**: Pele los extremos del cable cortado para exponer una pequeña sección de los conductores.
+   - **Conecte al interruptor**: 
+     - Conecte un extremo del cable cortado (proveniente del porta baterías) al terminal de entrada del interruptor.
+     - Conecte el otro extremo del cable cortado (que va hacia el driver L298N) al terminal de salida del interruptor.
+   - **Asegúrese de que las conexiones sean seguras**, usando soldadura o conectores según sea necesario.
+3. Verifique que el interruptor funcione correctamente: En posición apagada, no debe haber alimentación al driver L298N; en posición encendida, debe fluir corriente al sistema.
+
+Con estas instrucciones, el robot PIERO estará completamente ensamblado y listo para cargar el código desde MATLAB SIMULINK y realizar sus tareas programadas.
+
+
+#Proyecto PIERO: Diagrama de Bloques en Simulink
+
+Este documento detalla y explica cada uno de los subsistemas implementados en el proyecto del robot PIERO, utilizando MATLAB Simulink para el control y la simulación del sistema.
+
+---
+
+## **1. Subsistema: Control PID**
+
+### Descripción:
+Este subsistema implementa dos controladores PID (uno para cada motor) que ajustan la velocidad del robot en función de una referencia de velocidad lineal.
+
+### Componentes:
+- **Entradas:**
+  - Velocidad deseada (en m/s).
+- **Salidas:**
+  - Señal PWM para cada motor, en el rango de -255 a +255.
+- **Bloques principales:**
+  - Dos controladores PID (uno para el motor izquierdo y otro para el derecho).
+  - Sumadores para calcular el error.
+
+### Funcionamiento:
+1. La velocidad deseada es comparada con la velocidad actual de cada motor.
+2. El error se procesa a través de los controladores PID, generando la señal PWM necesaria para ajustar la velocidad.
+
+---
+
+## **2. Subsistema: Matriz Cinemática Directa (MCD)**
+
+### Descripción:
+Convierte las velocidades de las ruedas individuales (vi, vd) en velocidades lineal y angular del robot (v, w).
+
+### Componentes:
+- **Entradas:**
+  - Velocidad de cada rueda (vi y vd).
+- **Salidas:**
+  - Velocidad lineal (v) y angular (w).
+- **Bloques principales:**
+  - Multiplicación de una matriz predefinida por el vector de velocidades de las ruedas.
+
+### Funcionamiento:
+La matriz usada es:
+```
+[ 1/2   1/2  ]
+[-1/d   1/d  ]
+```
+Donde:
+- d es la distancia entre las ruedas.
+Esta matriz transforma las velocidades de las ruedas en velocidades del robot.
+
+---
+
+## **3. Subsistema: Matriz Cinemática Inversa (MCI)**
+
+### Descripción:
+Convierte las velocidades del robot (v, w) en velocidades de las ruedas (vi, vd).
+
+### Componentes:
+- **Entradas:**
+  - Velocidad lineal (v).
+  - Velocidad angular (w).
+- **Salidas:**
+  - Velocidad de cada rueda (vi y vd).
+- **Bloques principales:**
+  - Multiplicación de una matriz predefinida por el vector [v, w].
+
+### Funcionamiento:
+La matriz usada es:
+```
+[  1   -d/2 ]
+[  1    d/2 ]
+```
+Donde:
+- d es la distancia entre las ruedas.
+
+---
+
+## **4. Subsistema: Odometría**
+
+### Descripción:
+Calcula la posición y orientación del robot (x, y, θ) utilizando las velocidades lineal y angular del robot (v, w).
+
+### Componentes:
+- **Entradas:**
+  - Velocidad lineal (v).
+  - Velocidad angular (w).
+- **Salidas:**
+  - Posición (x, y).
+  - Orientación (θ).
+- **Bloques principales:**
+  - Funciones trigonométricas (coseno y seno).
+  - Integradores.
+
+### Funcionamiento:
+1. Se calculan las derivadas de las coordenadas x e y usando las velocidades y la orientación actual.
+2. Las derivadas se integran para obtener la posición actual.
+3. La orientación (θ) también se integra para obtener el ángulo actual del robot.
+
+---
+
+## **5. Subsistema: Modelo Dinámico del Robot (PieroModel)**
+
+### Descripción:
+Simula el comportamiento dinámico del robot basado en las constantes de transferencia de los motores.
+
+### Componentes:
+- **Entradas:**
+  - Señales PWM para los motores.
+- **Salidas:**
+  - Velocidad de las ruedas (en m/s).
+- **Bloques principales:**
+  - Constantes de transferencia para cada motor (Tf_izq y Tf_dcha).
+
+### Funcionamiento:
+Las constantes de transferencia modelan la relación entre el PWM de entrada y la velocidad de salida de los motores.
+
+---
+
+## **6. Subsistema: Controlador Básico (controladorBA)**
+
+### Descripción:
+Transforma la velocidad deseada en valores PWM utilizando tablas de búsqueda (lookup tables).
+
+### Componentes:
+- **Entradas:**
+  - Velocidad deseada (m/s).
+- **Salidas:**
+  - Señales PWM para cada motor.
+- **Bloques principales:**
+  - Tablas de búsqueda (1-D Lookup Table).
+
+### Funcionamiento:
+Las tablas convierten directamente la velocidad deseada en el valor PWM necesario para alcanzarla.
+
+---
+
+## **7. Subsistema: Encoders y Cálculo de Distancia (encoders_distancia)**
+
+### Descripción:
+Convierte las señales de los encoders en una medida de distancia recorrida por cada rueda.
+
+### Componentes:
+- **Entradas:**
+  - Ticks de los encoders (señales digitales).
+- **Salidas:**
+  - Distancia recorrida (en metros).
+- **Bloques principales:**
+  - Conversiones basadas en la circunferencia de las ruedas y la resolución del encoder.
+
+### Funcionamiento:
+1. Los ticks de los encoders se convierten en distancia usando la fórmula:
+   ```
+   Distancia = Ticks * (2 * π * Radio de la rueda) / Resolución del encoder
+   ```
+2. Esta distancia se utiliza posteriormente para calcular la velocidad y la odometría.
+
+---
+
+## **8. Subsistema: Encoders y Velocidad (encoders_velocidad)**
+
+### Descripción:
+Con este subsistema calculo la velocidad de cada rueda a partir de las señales de los encoders.
+
+### Componentes:
+- **Entradas:**
+  - Señales de los encoders para las ruedas izquierda y derecha.
+- **Salidas:**
+  - Velocidad de cada rueda (en m/s).
+- **Bloques principales:**
+  - Multiplicador para convertir ticks en metros.
+  - Diferenciador para calcular velocidad.
+
+### Funcionamiento:
+1. Los ticks de los encoders se convierten en distancia recorrida.
+2. Posteriormente, derivo estas distancias para obtener la velocidad de cada rueda.
+
+---
+
+## **9. Subsistema: LEDs**
+
+### Descripción:
+Este subsistema controla el encendido y apagado de LEDs según ciertas condiciones.
+
+### Componentes:
+- **Entradas:**
+  - Señales de control.
+- **Salidas:**
+  - Estados de los LEDs (encendido/apagado).
+- **Bloques principales:**
+  - Operadores lógicos.
+  - Pines digitales del Arduino.
+
+### Funcionamiento:
+1. Uso operadores lógicos para determinar el estado de los LEDs.
+2. Los pines digitales del Arduino controlan directamente los LEDs conectados.
+
+---
+
+## **10. Subsistema: Motores**
+
+### Descripción:
+Este subsistema es el encargado de controlar la dirección y la velocidad de los motores del robot, permitiéndome manejar el movimiento de manera precisa.
+
+### Componentes:
+- **Entradas:**
+  - Señales PWM (de -255 a +255) que indican la potencia y dirección de rotación.
+- **Salidas:**
+  - Control de los motores izquierdo y derecho (pines de dirección y habilitación).
+
+### Funcionamiento:
+1. Los valores PWM entrantes determinan la dirección y la intensidad de rotación de los motores.
+2. Utilizo pines digitales del Arduino para enviar las señales adecuadas al driver de motores:
+   - Señales de habilitación (`Enable`) activan los motores.
+   - Pines de dirección (`IN1`, `IN2`, `IN3`, `IN4`) controlan la rotación hacia adelante o atrás.
+3. El sistema incluye lógica para manejar frenado y dirección neutral cuando PWM es cero.
+
+---
+
+## **11. Subsistema: Sensores**
+
+### Descripción:
+Con este subsistema leo los datos de los sensores analógicos para detectar obstáculos y tomar decisiones de navegación.
+
+### Componentes:
+- **Entradas:**
+  - Lecturas de los sensores ultrasónicos conectados a pines analógicos (A8 y A9).
+- **Salidas:**
+  - Distancias en centímetros calculadas a partir de las señales analógicas.
+
+### Funcionamiento:
+1. Las señales analógicas se procesan con una conversión lineal basada en el rango del sensor:
+   - Fórmula utilizada: `(2 * 100) / 1024`, donde 1024 es la resolución del ADC.
+2. Los datos de los sensores se combinan para identificar la posición y distancia de los obstáculos.
+3. Utilizo esta información en tiempo real para ajustar el movimiento del robot y evitar colisiones.
+
+---
+
+Con esto, completo la descripción de los subsistemas del proyecto PIERO en Simulink, asegurándome de detallar cómo cada componente contribuye al control y la funcionalidad del robot en su totalidad.
+
+#Proyecto PIERO: Modelos en Simulink
+
+Este documento describe y explica los diferentes modelos que he implementado en Simulink para el robot PIERO. Cada modelo utiliza los subsistemas previamente descritos y cumple con un propósito específico dentro del control, navegación y simulación del robot.
+
+---
+
+## **1. Modelo: Baldosas4100cm**
+
+### Propósito:
+Este modelo permite que el robot recorra una distancia de 4,1 metros, lo que corresponde a 10 baldosas de 41 cm cada una.
+
+### Descripción:
+- Se utiliza el subsistema `encoders_distancia` para medir la distancia recorrida.
+- Compara la distancia medida con el objetivo (4,1 metros).
+- Al alcanzar la distancia deseada, el modelo detiene los motores utilizando el subsistema `motores`.
+
+### Componentes clave:
+- Comparador de distancia (> 4.1).
+- Subsistemas: `encoders_distancia` y `motores`.
+
+### Funcionamiento:
+1. El robot comienza a moverse.
+2. La distancia recorrida se mide continuamente.
+3. Cuando la distancia supera los 4,1 metros, los motores se detienen.
+
+---
+
+## **2. Modelo: ControlBA**
+
+### Propósito:
+Controla el robot mediante el subsistema `controladorBA`, que transforma una referencia de velocidad en señales PWM.
 
-### Placa de Desarrollo
+### Descripción:
+- Utiliza referencias de velocidad (ejemplo: [-0.105, 0.105] m/s).
+- Transforma las referencias en señales PWM utilizando el subsistema `controladorBA`.
+- Simula el comportamiento del robot mediante `PieroHw`.
+
+### Componentes clave:
+- Subsistemas: `controladorBA` y `PieroHw`.
 
-En el núcleo esencial del sistema se encuentra la placa de desarrollo ARDUINO MEGA2560. Esta placa, en conjunto con el software Arduino IDE, posibilita una reprogramación sencilla y eficaz en tiempo real, lo cual es ideal para el desarrollo de prototipos.
+### Funcionamiento:
+1. La referencia de velocidad se introduce al sistema.
+2. Se genera el PWM necesario para que el robot alcance la velocidad deseada.
+3. El comportamiento del robot es simulado.
+
+---
 
-La estructura externa de la placa incluye las siguientes entradas y salidas (pines):
+## **3. Modelo: ControlBC**
 
-- **Pines Digitales (PWM):** 1-13
-- **Pines Digitales:** 23-52
-- **Pines Analógicos:** A0-A15
-- **Pines de Alimentación:** 8
-- **Pin de Alimentación:** 5V+
+### Propósito:
+Implementa un control PID básico utilizando el subsistema `BCcontroler` para ajustar la velocidad del robot.
 
-Además, se destacan bloques y funcionalidades específicas.
+### Descripción:
+- Ajusta la velocidad en base a una referencia.
+- Utiliza el subsistema `BCcontroler` para calcular el PWM.
+- Simula el movimiento con el subsistema `Piero`.
 
-Habiendo presentado una visión general de los recursos disponibles en la placa, a continuación, describiremos el cableado y la funcionalidad, proporcionando detalles sobre la conexión de cada componente para asegurar un montaje correcto.
+### Componentes clave:
+- Subsistemas: `BCcontroler` y `Piero`.
 
+### Funcionamiento:
+1. La referencia de velocidad se compara con la velocidad actual.
+2. El controlador PID ajusta el PWM.
+3. El robot alcanza la velocidad deseada y se simula el comportamiento.
 
-**Configuración del Componente RGB y Baterías**
+---
 
-A continuación, detallaremos la configuración del LED RGB y las baterías del robot PIERO en el entorno de Arduino.
+## **4. Modelo: ControlServo**
 
-### LED RGB
+### Propósito:
+Controla el movimiento de un servo motor conectado al Arduino.
 
-El LED RGB, modelo: "LedModel", se conecta directamente a los pines específicos del Arduino para la gestión de colores. La conexión se realiza en los siguientes pines de salidas digitales:
+### Descripción:
+- Envía un ángulo deseado (ejemplo: 90 grados) al servo.
+- Utiliza el bloque `Servo Write` para enviar el comando.
 
-- Pin 49 (Azul)
-- Pin 51 (Rojo)
-- Pin 53 (Verde)
+### Componentes clave:
+- Entrada de ángulo (90 grados).
+- Bloque Arduino `Servo Write`.
 
-Además, es esencial conectar un pin de tierra o GND para completar el circuito.
+### Funcionamiento:
+1. Se introduce el ángulo deseado.
+2. El comando se envía al servo motor.
+3. El servo motor se posiciona en el ángulo especificado.
 
-### Baterías
+---
 
-La alimentación del robot y sus componentes se logra mediante tres baterías en serie con modelo LGABD11865. Estas baterías están alojadas en una carcasa con dos salidas clave:
+## **5. Modelo: ControlVehículo**
 
-- GND (Negro): Conectado a tierra para cerrar el circuito.
-- VCC (Rojo): Conectado a un interruptor (Switch 2) para el control de encendido y apagado.
+### Propósito:
+Controla el movimiento del robot en una trayectoria, utilizando los subsistemas de cinemática directa e inversa, control de ruedas y odometría.
 
-Es importante tener en cuenta que estas baterías deben mantener un voltaje superior a 11 V para garantizar un rendimiento óptimo y una vida útil prolongada.
+### Descripción:
+- Calcula velocidades de ruedas (vi, vd) a partir de velocidades deseadas (v, w).
+- Controla las ruedas usando `PieroControladoV`.
+- Monitorea la odometría del robot para graficar la trayectoria en XY.
 
-### Voltímetro
+### Componentes clave:
+- Subsistemas: `MCI`, `PieroControladoV`, `MCD`, `Odómetria`.
 
-Utilizamos un voltímetro sencillo compuesto por tres unidades de 7-Segmentos, modelo QH-DC028-AB-C. La conexión se establece de la siguiente manera:
+### Funcionamiento:
+1. Se introduce una velocidad deseada (lineal y angular).
+2. Los subsistemas calculan las velocidades de las ruedas y controlan el movimiento.
+3. La odometría se registra y se grafica la posición del robot.
 
-- Salida a GND (Negra).
-- Entrada conectada al Switch (1) (Roja).
-- Conexión adicional al driver de potencia a 12V.
+---
 
-El voltímetro tiene dos funciones controladas por un interruptor. Al ser accionado hacia abajo, muestra el voltaje actual en las baterías. Al ser accionado hacia arriba, muestra el voltaje en la placa Arduino.
+## **6. Modelo: EvitaParedes**
 
-### Switch
+### Propósito:
+Permite al robot detectar y evitar paredes utilizando sensores de proximidad.
 
-El interruptor utilizado es un "6a 125v On-off-on 3 Pines", cuenta con tres polos de conexión etiquetados como (1, 2, 3). Dos de ellos están destinados a estados diferentes, mientras que el tercero se conecta a tierra. Es crucial no conectar a tierra el polo designado, ya que podría provocar un cortocircuito en el montaje. La asignación de funciones se realiza de la siguiente manera:
+### Descripción:
+- Utiliza el subsistema `sensores` para medir distancias.
+- Enciende LEDs de advertencia mediante el subsistema `leds`.
+- Ajusta el movimiento de los motores para evitar colisiones.
 
-- Polo (1): Conectado al voltímetro y al driver de potencia a 12V.
-- Polo (2): Asociado a las funciones del voltímetro (abajo o arriba).
-- Polo (3): Conexión a tierra (no conectado)
-  
-### Sensores de Ultrasonido (Modelo US-016)
+### Componentes clave:
+- Subsistemas: `sensores`, `leds`, `motores`.
 
-Contamos con dos dispositivos de ultrasonido, que operan como sensores de distancia. Estos sensores, del modelo US-016, operan a 5V y 3.8 mA y cuentan con un rango de 0 a 70 grados centígrados. Cada sensor dispone de cuatro pines de conexión, con funciones específicas:
+### Funcionamiento:
+1. Los sensores detectan la proximidad de una pared.
+2. Los LEDs indican una advertencia.
+3. El controlador ajusta las señales a los motores para evitar la colisión.
 
-- GND y VCC: Pines de alimentación.
-- Pin RANGE: Controla el rango de acción del sensor (3m o 1m de distancia de detección). En nuestro caso, conectamos este pin a Vin de la placa Arduino, estableciendo así el rango en 1 metro.
-- Salida Analógica (AO): Proporciona una salida continua en un rango de aproximadamente 10 a 1024.
+---
 
-Para la conexión con la placa Arduino, la salida analógica se conecta directamente a través de los siguientes pines:
+## **7. Modelo: PulsoMotores**
 
-- Sensor Izquierdo: Pin A9 (Entrada Analógica) en la placa Arduino.
-- Sensor Derecho: Pin A8 (Entrada Analógica) en la placa Arduino.
+### Propósito:
+Simula un escenario donde los motores reciben pulsos de velocidad predefinidos.
 
-Con esta configuración, los sensores de ultrasonido proporcionarán una respuesta continua sobre la distancia en su rango de acción específico.
+### Descripción:
+- Utiliza una señal de entrada predefinida (`EscenarioRampa`).
+- Genera pulsos para los motores.
+- Mide la respuesta de los motores.
 
-### Driver de Potencia (Modelo L298N)
+### Componentes clave:
+- Subsistema: `PieroHw`.
+- Escenario predefinido.
 
-El driver de potencia seleccionado es el modelo L298N, el cual incorpora un regulador de potencia. Las conexiones necesarias para su funcionamiento son las siguientes:
+### Funcionamiento:
+1. Se envía un pulso de señal al motor.
+2. Se mide la velocidad de respuesta del motor.
+3. Los resultados se visualizan.
 
-- **Entrada de 5V+:** Conectada al multiconector 1 para proporcionar la alimentación necesaria al regulador de potencia.
-- **Entrada de 12V+:** Conectada al primer polo del interruptor (Switch).
-- **Entradas IN1, IN2, IN3, e IN4:** Conectadas a los pines 10, 11, 12 y 13 respectivamente en la placa Arduino, para controlar la dirección del movimiento y la velocidad de los motores.
+---
 
-Además de la conexión a tierra GND , el driver de potencia dispone de 4 salidas, dos para cada motor, izquierdo y derecho. 
+## **8. Modelo: RampaMotores**
 
+### Propósito:
+Simula un escenario donde los motores reciben una rampa de velocidad.
 
-### Motores:
+### Descripción:
+- Genera una rampa de PWM.
+- Observa el comportamiento del robot mediante `PieroHw`.
 
-Explicaremos ahora la configuración de los motores empleados para la movilidad del robot PIERO. Se trata de motores de 12V DC y 170 RPM, modelo JGA-25-370, equipados con encoders ópticos o Hall.
+### Componentes clave:
+- Subsistema: `PieroHw`.
 
-- **Modelo:** JGA-25-370
-- **Voltaje:** 12V DC
-- **Velocidad:** 170 RPM
-- **Encoders:** Ópticos o Hall
-- **Salidas de Encoders:** Cuadratura (Dos salidas en forma de tren de pulsos desfasadas en un 90%)
+### Funcionamiento:
+1. Se introduce una rampa de PWM al motor.
+2. La velocidad resultante del robot se mide y visualiza.
 
-Estos motores con encoders permiten determinar tanto la velocidad de giro como su sentido (hacia adelante o retroceso), gracias a las dos salidas en forma de tren de pulsos desfasadas en un 90%.
+---
 
+## **9. Modelo: TrayectoriaObstáculos**
 
-# Motores
+### Propósito:
+Permite al robot seguir una trayectoria predeterminada mientras evita obstáculos detectados en su camino.
 
-Esta tarea consiste en desarrollar un modelo destinado a controlar motores. Para la programación de la placa Arduino, es esencial agregar una librería específica para Arduino en Simulink. Una vez hecho esto, incorporamos un bloque de PWM que proporcionará al motor una Señal de Modulación de Pulso. 
- 
- ![PWM](https://github.com/Escuela-de-Ingenierias-Industriales/LaboratorioRobotica-lr2023grupo04/blob/c8a4a450a55ae6e0b820ab7be42e22f7c512f36f/Im%C3%A1genes/Model%20Motor/PWM.png)
+### Descripción:
+Este modelo combina las capacidades de navegación y detección de obstáculos. Los sensores del robot detectan objetos cercanos, y el sistema ajusta dinámicamente la trayectoria para esquivarlos mientras registra la odometría. Este modelo es clave para ambientes no estructurados.
 
-Dado que no conocemos la correspondencia entre la dirección y a qué motor se refiere cada pin, realizaremos los test necesarios para cononcer a que pin va asociado cada dirección.
+### Componentes clave:
+- Subsistemas: `sensores`, `MCI`, `MCD`, `Odómetria`.
+- Bloques de decisión para ajustar velocidades.
 
-- PIN 13: Izquierda Enable
-- PIN 12: Izquierda Hacia Delante
-- PIN 11: Izquierda Hacia Atrás
-- PIN 10: Derecha Hacia Atrás
-- PIN 9: Derecha Hacia Delante
-- PIN 8: Derecha Enable
+### Funcionamiento:
+1. El robot sigue una trayectoria definida por puntos.
+2. Los sensores detectan obstáculos a una distancia específica.
+3. Se ajustan las velocidades de las ruedas para rodear el obstáculo.
+4. La nueva trayectoria se registra y se grafica en tiempo real.
 
-# Señalización y Batería
+---
 
-Este proyecto en Matlab tiene como objetivo desarrollar un modelo para decodificar una entrada decimal en el rango de 0 a 15. La representación binaria de este número consta de 4 bits, los cuales activarán colores individuales (R, G y B) y un último bit para controlar el parpadeo.
+## **10. Modelo: TrayectoriaPurePursuit**
 
-## Descripción del Modelo
+### Propósito:
+Implementa el algoritmo Pure Pursuit para que el robot siga una serie de puntos en el espacio de manera eficiente y precisa.
 
-El propósito principal de este circuito es conectarlo a un sensor de batería para indicar si la misma se encuentra en un nivel adecuado de voltaje para su correcto funcionamiento o si está por debajo de un umbral. Cuando la batería alcanza un voltaje crítico, su uso podría deteriorarla rápidamente.
+### Descripción:
+Este modelo utiliza el algoritmo Pure Pursuit para calcular las velocidades lineales y angulares necesarias para alcanzar cada punto en una trayectoria predefinida. Es ideal para navegación en interiores o en trayectorias complejas. La integración con la odometría asegura una representación precisa de la trayectoria.
 
-### Funcionamiento
+### Componentes clave:
+- Subsistemas: `MCI`, `MCD`, `Odómetria`, `PieroControladoV`.
+- Algoritmo Pure Pursuit.
+- Bloques de visualización para graficar la trayectoria.
 
-1. **Entrada Decimal:** Utilizamos una entrada decimal que se ajusta manualmente desde Matlab, la cual posteriormente conectaremos al sensor de la batería.
+### Funcionamiento:
+1. Se introducen los waypoints que definen la trayectoria deseada.
+2. El algoritmo calcula las velocidades lineales y angulares necesarias en cada instante.
+3. El robot ajusta su posición para alcanzar cada waypoint, mientras la odometría registra y visualiza el recorrido real.
 
-2. **Bloques Bitwise como Puertas AND:** La entrada decimal pasa por 4 bloques Bitwise configurados como puertas AND. Cada bloque realiza una operación AND con un número específico en binario (8, 4, 2, 1), extrayendo información de un solo bit.
+---
 
-3. **Salida de los Bloques Bitwise:** El resultado de cada operación AND será 8 si el bit correspondiente en la entrada es 1 y 0 si es 0. La salida se dirige a una puerta lógica, donde solo nos interesa si el valor es 0 (0 lógico) o diferente de cero (1 lógico).
+# Wiki del Proyecto PIERO: Modelos Avanzados en Simulink
 
+Este documento detalla los modelos avanzados en Simulink desarrollados para el robot PIERO. Estos modelos abarcan sistemas complejos de control y navegación, centrándose en cálculos de trayectorias y algoritmos más sofisticados para tareas específicas.
 
-# Evita Paredes
+---
 
-Después de desarrollar los modelos para los LEDs, motores y sensores de ultrasonido, se propone la implementación de un controlador que evite las paredes. El objetivo es crear un controlador lineal cruzado que relacione la distancia de los sensores con la velocidad de los motores y, al mismo tiempo, muestre un color RGB específico según la acción que esté realizando. La idea principal es la siguiente:
+## **11. Modelo: Trayectoria Pure Pursuit**
 
-- Cuando uno de los sensores detecta una distancia menor a un valor específico, los motores reducen su velocidad de forma cruzada. Es decir, el sensor izquierdo reduce la velocidad del motor derecho, y el sensor derecho reduce la velocidad del motor izquierdo.
+### Propósito:
+El objetivo de este modelo es implementar el algoritmo Pure Pursuit para permitir que el robot siga una serie de puntos predefinidos en un espacio bidimensional.
 
-- Cuando ambos sensores detectan cercanía a la pared, por ejemplo, en una esquina, los motores se detienen.
+### Descripción:
+- El bloque de puntos de referencia ("Waypoints") define las posiciones deseadas para el robot.
+- El algoritmo Pure Pursuit calcula las velocidades lineales y angulares necesarias para que el robot alcance los puntos de referencia de manera suave.
+- La cinemática inversa (`MCI`) traduce las velocidades calculadas en comandos para las ruedas individuales.
+- La cinemática directa (`MCD`) permite monitorear el movimiento del robot y calcular su posición mediante el subsistema de odometría.
 
-- Se asigna un color RGB específico para cada una de las distintas acciones programadas.
+### Funcionamiento:
+1. El algoritmo Pure Pursuit toma como entrada la posición actual del robot y los puntos deseados.
+2. Calcula las velocidades necesarias para minimizar el error entre la posición actual y el objetivo inmediato.
+3. La posición y trayectoria del robot se grafican en el bloque `XY Graph` para visualización.
 
-Para llevar a cabo esta tarea, se agregan los modelos creados en un modelo TOP al que llamaremos "Piero". Una vez añadidos, creamos dos subsistemas que nos permitan controlar los sensores y actuadores. Para relacionar la distancia medida por los sensores ultrasonidos con el LED RGB, se crea el subsistema "Señalización".
+### Componentes clave:
+- Bloques: `Waypoints`, `MCI`, `PieroControladoV`, `MCD`, `Odometría`.
+- Salida visual: Gráfico XY.
 
-# Encoders 
+---
 
-## S-Function
+## **12. Modelo: Trayectoria StateFlow**
 
-El bloque "PruebaEncodersSfunction" desempeña un papel crucial en la calibración del PIERO. Se encarga de leer los datos de los ejes de las ruedas, como velocidad y sentido, gracias a su construcción electrónica en cuadratura. Una mala calibración o funcionamiento de este bloque puede resultar en dispersiones enormes respecto a las consignas dadas.
+### Propósito:
+Permite al robot seguir una trayectoria compleja definida por estados y transiciones, utilizando un enfoque basado en diagramas StateFlow.
 
-Es importante garantizar la correcta conexión física de los componentes (Motores y Encoders), ya que un fallo de conexión podría detener la medición de datos o la ejecución de las instrucciones asignadas.
+### Descripción:
+- El bloque `Clase` define estados específicos para el robot, como avanzar, girar o detenerse.
+- Cada estado se asocia con velocidades lineales y angulares calculadas mediante los subsistemas `MCI` y `MCD`.
+- La odometría registra la posición y orientación del robot para ajustar su movimiento.
 
-Para lograr esto, se incluye una S-Function que añade un código C para recibir los datos de los encoders desde los pines asignados. Estos datos se reciben en formato de contador de pulsos, un número entero positivo o negativo, creciente o decreciente según el sentido de giro de la rueda (Pulsos).
+### Funcionamiento:
+1. El robot comienza en un estado inicial, por ejemplo, "Avanzar".
+2. Cuando se cumplen condiciones predefinidas, como alcanzar una coordenada específica, se realiza la transición al siguiente estado.
+3. El movimiento y la posición se visualizan en tiempo real.
 
-# Función de Transferencia
+### Componentes clave:
+- Subsistemas: `StateFlow`, `MCI`, `PieroControladoV`, `MCD`, `Odometría`.
+- Salida: Gráfico XY y orientación.
 
-Para obtener la función de transferencia que modela el comportameinto de nuestro robot detallaremos una consecución de pasos que se describen a continuación:
+---
 
-1. Mediante los subsistemas de motor y encoders obtendremos una matriz con los valores de respuesta de cada rueda. 
+## **13. Modelo: Trayectoria StateFlowO**
 
-2. Con dichos datos, obtenidos de la matriz, a partir de la app System Indentification Toolbox:
+### Propósito:
+Controlar la orientación del robot mientras sigue una trayectoria mediante un controlador PID integrado con StateFlow.
 
-2.1 Comprobación de que la rueda izquierda sigue la señal de entrada
+### Descripción:
+- Este modelo introduce un controlador PID adicional para ajustar la orientación angular del robot en cada punto de la trayectoria.
+- Utiliza `StateFlow` para gestionar transiciones entre diferentes comportamientos del robot, como avanzar o girar.
+- El subsistema `Odometría` monitorea continuamente la posición y orientación.
 
-2.2 De la misma manera para la rueda derecha
+### Funcionamiento:
+1. La orientación actual se compara con la deseada.
+2. El controlador PID ajusta las velocidades angulares para corregir desviaciones.
+3. El robot sigue la trayectoria y ajusta su orientación en tiempo real.
 
-# Seguimiento de trayectorias con persecución pura y programación con mfunction
+### Componentes clave:
+- Subsistemas: `PID`, `StateFlow`, `MCI`, `PieroControladoV`, `MCD`, `Odometría`.
+- Salida visual: Gráfico XY y orientación angular.
 
-# Control de trayectorias con señales de relés y diagramas de estados
+---
+
+## **14. Modelo: TrayectoriaVW**
+
+### Propósito:
+Simula el seguimiento de una trayectoria utilizando un parámetro de velocidad lineal (v) y velocidad angular (w) como entrada.
+
+### Descripción:
+- El bloque `Salida1` genera una señal de referencia para las velocidades lineales y angulares.
+- Los subsistemas `MCI` y `MCD` convierten estas velocidades en comandos para las ruedas del robot.
+- La odometría permite visualizar el movimiento del robot y su trayectoria.
+
+### Funcionamiento:
+1. Las velocidades lineales y angulares se introducen como referencias.
+2. Los comandos se traducen en movimientos de las ruedas.
+3. La posición y orientación del robot se actualizan y grafican.
+
+### Componentes clave:
+- Bloques: `Salida1`, `MCI`, `MCD`, `Odometría`.
+- Salida visual: Gráfico XY.
+
+
+Como conclusión cabe destacar que durante la realización completa del PIERO, cada integrante que lo realice aprenderá en gran medida debido a que está vinculado a un mundo repleto de sabiduría y curiosidad. Ha sido un honor realizar este proyecto. Muchas gracias por la experiencia.
