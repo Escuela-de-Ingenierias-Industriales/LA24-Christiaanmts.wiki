@@ -119,6 +119,8 @@ En esta sección, se describirán los principales componentes electrónicos y me
 ## 1. **Placa Controladora: Arduino Mega 2560**
 La placa Arduino Mega 2560 es el cerebro del robot PIERO. Esta placa permite la programación y el control de los diferentes componentes conectados a ella. 
 
+![imagen](https://github.com/user-attachments/assets/f732a4bf-4b43-45cc-9987-2c4e4aa32a7c)
+
 ### Características:
 - Microcontrolador: ATmega2560.
 - Voltaje de operación: 5V.
@@ -141,6 +143,8 @@ La placa Arduino Mega 2560 es el cerebro del robot PIERO. Esta placa permite la 
 ## 2. **Sensores de Ultrasonido: US-016**
 Estos sensores son esenciales para la detección de obstáculos. Funcionan emitiendo un pulso ultrasónico y midiendo el tiempo que tarda en regresar después de rebotar en un obstáculo.
 
+![imagen](https://github.com/user-attachments/assets/a2b2c804-4786-4357-bc1f-d967c156eac9)
+
 ### Características:
 - Rango de detección: 2 cm a 4 m.
 - Precisión: +/- 0.3 cm.
@@ -158,6 +162,8 @@ Estos sensores son esenciales para la detección de obstáculos. Funcionan emiti
 
 ## 3. **Driver de Motores: L298N**
 El driver L298N permite controlar los motores de corriente directa del robot PIERO. Su función principal es regular el flujo de corriente hacia los motores, permitiendo controlar tanto la velocidad como la dirección de rotación.
+
+![imagen](https://github.com/user-attachments/assets/eeb1e2f8-db05-410e-9656-a745429b04ef)
 
 ### Características:
 - Voltaje de entrada: 5V a 35V.
@@ -179,6 +185,10 @@ El driver L298N permite controlar los motores de corriente directa del robot PIE
 ## 4. **Baterías 18650 y Porta Baterías**
 Las baterías 18650 son una fuente de energía confiable y recargable que proporciona el voltaje necesario para alimentar tanto la placa Arduino como los motores y sensores.
 
+![imagen](https://github.com/user-attachments/assets/4e17118c-f71e-446d-9ed7-ca0e7c481c6b)
+
+![imagen](https://github.com/user-attachments/assets/163c4eb1-0b6c-46ad-aa3a-a7511be9417e)
+
 ### Características:
 - Capacidad típica: 2200 mAh a 3500 mAh.
 - Voltaje nominal: 3.7V por celda.
@@ -194,6 +204,8 @@ Las baterías 18650 son una fuente de energía confiable y recargable que propor
 
 ## 5. **Voltímetro y Sistema de Conexión**
 El voltímetro es un componente adicional que permite monitorear en tiempo real el nivel de carga de las baterías, asegurando que el robot opere dentro de los límites seguros de energía.
+
+![imagen](https://github.com/user-attachments/assets/0f88c5f6-9bab-4a9b-b108-46659d3a24dc)
 
 ### Características:
 - Rango de medición: 0V a 30V.
@@ -306,8 +318,8 @@ Este subsistema implementa dos controladores PID (uno para cada motor) que ajust
   - Sumadores para calcular el error.
 
 ### Funcionamiento:
-1. La velocidad deseada es comparada con la velocidad actual de cada motor.
-2. El error se procesa a través de los controladores PID, generando la señal PWM necesaria para ajustar la velocidad.
+1. La velocidad deseada es comparada con la velocidad actual de cada motor (en el modelo ControlBC, explicado posteriormente).
+2. El error se procesa a través de los controladores PID, generando la señal PWM necesaria para ajustar la velocidad (en el modelo Piero, explicado posteriormente).
 
 ---
 
@@ -615,6 +627,8 @@ Implementa un control PID básico utilizando el subsistema `BCcontroler` para aj
 2. El controlador PID ajusta el PWM.
 3. El robot alcanza la velocidad deseada y se simula el comportamiento.
 
+![imagen](https://github.com/user-attachments/assets/c5a31a3e-2be1-447e-9e88-fd38447257d0)
+
 ---
 
 ## **4. Modelo: ControlServo**
@@ -876,6 +890,3 @@ A continuación se detallan las tareas a documentar en el proyecto, junto con el
 
 9. [Elementos adicionales realizados (Proyecto opcional puntúa de 0 a 2 puntos globales)]
    - **Nota grupal Grupal:** x (no realizado)
-
-
-[Kit completo](https://github.com/Escuela-de-Ingenierias-Industriales/LaboratorioRobotica-lr2023grupo04/blob/43d86fe2575cfa10c99f7ca5a84e8ff3918bda31/Im%C3%A1genes/Im%C3%A1genes%20Hardware/modelo_completo.jpeg)
