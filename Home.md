@@ -850,29 +850,32 @@ README:
 
 A continuación se detallan las tareas a documentar en el proyecto, junto con el grado de consecución grupal y la experiencia personal individual:
 
-1. [Estudio de la plataforma robótica móvil PIERO, I/O y navegación reactiva básica en Simulink sobre Arduino](Hardware/Documentacion.md)
+1. [Estudio de la plataforma robótica móvil PIERO, I/O y navegación reactiva básica en Simulink sobre Arduino]
    - **Nota Grupal:** 10
 
-2. [Lectura de los codificadores y funciones de programación de bajo nivel en Simulink (sfunction)](Documentación/5.Encoders.md)
+2. [Lectura de los codificadores y funciones de programación de bajo nivel en Simulink (sfunction)]
    - **Nota Grupal:** 9
 
-3. [Identificación y simulación de los sistemas motor, comunicaciones serie y generador de señales en Simulink](Documentación/4.EvitarObstáculos.md)
+3. [Identificación y simulación de los sistemas motor, comunicaciones serie y generador de señales en Simulink]
    - **Nota Grupal:** 9
 
-4. [Ajuste de los controladores de velocidad de PIERO](Documentación/6.FunciónTransferencia.md)
+4. [Ajuste de los controladores de velocidad de PIERO]
    - **Nota Grupal:** 7.5
 
-5. [Modelado cinemático con control de orientación](link_al_repositorio/tarea5.md)
+5. [Modelado cinemático con control de orientación]
    - **Nota Grupal:** 6
 
-6. [Control de trayectorias con señales de relés y diagramas de estados](Documentación/8.SeñalRele.md)
+6. [Control de trayectorias con señales de relés y diagramas de estados]
    - **Nota Grupal:** 7
 
-7. [Seguimiento de trayectorias con persecución pura y programación con mfunction](Documentación/7.ModeloCinamáticoOrientación.md)
+7. [Seguimiento de trayectorias con persecución pura y programación con mfunction]
    - **Nota Grupal:** 8.5
 
-8. [Seguimiento de trayectorias de aceleración limitada con evitación de obstáculos](link_al_repositorio/tarea8.md)
+8. [Seguimiento de trayectorias de aceleración limitada con evitación de obstáculos]
    - **Nota grupal Grupal:** 4
 
-9. [Elementos adicionales realizados (Proyecto opcional puntúa de 0 a 2 puntos globales)](link_al_repositorio/tarea9.md)
-   - **Nota grupal Grupal:** x
+9. [Elementos adicionales realizados (Proyecto opcional puntúa de 0 a 2 puntos globales)]
+   - **Nota grupal Grupal:** x (no realizado)
+
+
+[Kit completo](https://github.com/Escuela-de-Ingenierias-Industriales/LaboratorioRobotica-lr2023grupo04/blob/43d86fe2575cfa10c99f7ca5a84e8ff3918bda31/Im%C3%A1genes/Im%C3%A1genes%20Hardware/modelo_completo.jpeg)
