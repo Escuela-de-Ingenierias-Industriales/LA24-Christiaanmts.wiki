@@ -289,8 +289,12 @@ Este documento detalla y explica cada uno de los subsistemas implementados en el
 
 ## **1. Subsistema: Control PID**
 
+![imagen](https://github.com/user-attachments/assets/10eb693e-d259-4073-b1e2-b711b5506216)
+
 ### Descripción:
 Este subsistema implementa dos controladores PID (uno para cada motor) que ajustan la velocidad del robot en función de una referencia de velocidad lineal.
+
+![imagen](https://github.com/user-attachments/assets/c1537eaf-f045-4000-9d91-873e9610a1f4)
 
 ### Componentes:
 - **Entradas:**
@@ -308,6 +312,8 @@ Este subsistema implementa dos controladores PID (uno para cada motor) que ajust
 ---
 
 ## **2. Subsistema: Matriz Cinemática Directa (MCD)**
+
+![imagen](https://github.com/user-attachments/assets/e0a2d0eb-0cfb-44cb-b75e-7772d78bf51d)
 
 ### Descripción:
 Convierte las velocidades de las ruedas individuales (vi, vd) en velocidades lineal y angular del robot (v, w).
@@ -334,6 +340,8 @@ Esta matriz transforma las velocidades de las ruedas en velocidades del robot.
 
 ## **3. Subsistema: Matriz Cinemática Inversa (MCI)**
 
+![imagen](https://github.com/user-attachments/assets/5b135cc2-aeff-4da7-b73f-cd8c97672386)
+
 ### Descripción:
 Convierte las velocidades del robot (v, w) en velocidades de las ruedas (vi, vd).
 
@@ -359,6 +367,9 @@ Donde:
 
 ## **4. Subsistema: Odometría**
 
+![imagen](https://github.com/user-attachments/assets/e6ecea1c-f771-45cc-810e-57376a7a6f40)
+
+
 ### Descripción:
 Calcula la posición y orientación del robot (x, y, θ) utilizando las velocidades lineal y angular del robot (v, w).
 
@@ -382,8 +393,10 @@ Calcula la posición y orientación del robot (x, y, θ) utilizando las velocida
 
 ## **5. Subsistema: Modelo Dinámico del Robot (PieroModel)**
 
+![imagen](https://github.com/user-attachments/assets/94a68323-5a0f-40b2-9626-2dee6ed34476)
+
 ### Descripción:
-Simula el comportamiento dinámico del robot basado en las constantes de transferencia de los motores.
+Simula el comportamiento dinámico del robot basado en las funciones de transferencia de los motores.
 
 ### Componentes:
 - **Entradas:**
@@ -399,6 +412,8 @@ Las constantes de transferencia modelan la relación entre el PWM de entrada y l
 ---
 
 ## **6. Subsistema: Controlador Básico (controladorBA)**
+
+![imagen](https://github.com/user-attachments/assets/54396aef-f750-4566-b753-8b102b876675)
 
 ### Descripción:
 Transforma la velocidad deseada en valores PWM utilizando tablas de búsqueda (lookup tables).
@@ -417,6 +432,8 @@ Las tablas convierten directamente la velocidad deseada en el valor PWM necesari
 ---
 
 ## **7. Subsistema: Encoders y Cálculo de Distancia (encoders_distancia)**
+
+![imagen](https://github.com/user-attachments/assets/d524c1ed-796a-4be1-8c1c-5efed12707fa)
 
 ### Descripción:
 Convierte las señales de los encoders en una medida de distancia recorrida por cada rueda.
@@ -440,6 +457,8 @@ Convierte las señales de los encoders en una medida de distancia recorrida por 
 
 ## **8. Subsistema: Encoders y Velocidad (encoders_velocidad)**
 
+![imagen](https://github.com/user-attachments/assets/59ad2083-6ba2-4ecc-a8a0-8f8d09f14b08)
+
 ### Descripción:
 Con este subsistema calculo la velocidad de cada rueda a partir de las señales de los encoders.
 
@@ -459,6 +478,8 @@ Con este subsistema calculo la velocidad de cada rueda a partir de las señales 
 ---
 
 ## **9. Subsistema: LEDs**
+
+![imagen](https://github.com/user-attachments/assets/0005f27e-6fcf-448b-a414-0655a24b44b7)
 
 ### Descripción:
 Este subsistema controla el encendido y apagado de LEDs según ciertas condiciones.
@@ -480,6 +501,8 @@ Este subsistema controla el encendido y apagado de LEDs según ciertas condicion
 
 ## **10. Subsistema: Motores**
 
+![imagen](https://github.com/user-attachments/assets/f1a98eeb-8cfa-4119-849a-a5adada8f1a1)
+
 ### Descripción:
 Este subsistema es el encargado de controlar la dirección y la velocidad de los motores del robot, permitiéndome manejar el movimiento de manera precisa.
 
@@ -499,6 +522,8 @@ Este subsistema es el encargado de controlar la dirección y la velocidad de los
 ---
 
 ## **11. Subsistema: Sensores**
+
+![imagen](https://github.com/user-attachments/assets/35af8e5f-eac9-49fc-9351-d3e6ffb9edc0)
 
 ### Descripción:
 Con este subsistema leo los datos de los sensores analógicos para detectar obstáculos y tomar decisiones de navegación.
@@ -527,6 +552,8 @@ Este documento describe y explica los diferentes modelos que he implementado en 
 
 ## **1. Modelo: Baldosas4100cm**
 
+![imagen](https://github.com/user-attachments/assets/dabdbcb6-a872-44ad-bda0-dae2ee7f1bee)
+
 ### Propósito:
 Este modelo permite que el robot recorra una distancia de 4,1 metros, lo que corresponde a 10 baldosas de 41 cm cada una.
 
@@ -548,6 +575,8 @@ Este modelo permite que el robot recorra una distancia de 4,1 metros, lo que cor
 
 ## **2. Modelo: ControlBA**
 
+![imagen](https://github.com/user-attachments/assets/8d9b9d0c-1452-4f6f-8d4d-f6c4efbe9a1f)
+
 ### Propósito:
 Controla el robot mediante el subsistema `controladorBA`, que transforma una referencia de velocidad en señales PWM.
 
@@ -567,6 +596,8 @@ Controla el robot mediante el subsistema `controladorBA`, que transforma una ref
 ---
 
 ## **3. Modelo: ControlBC**
+
+![imagen](https://github.com/user-attachments/assets/2a5a53a0-06c7-4c87-82e5-37ccffd2e7eb)
 
 ### Propósito:
 Implementa un control PID básico utilizando el subsistema `BCcontroler` para ajustar la velocidad del robot.
@@ -588,6 +619,8 @@ Implementa un control PID básico utilizando el subsistema `BCcontroler` para aj
 
 ## **4. Modelo: ControlServo**
 
+![imagen](https://github.com/user-attachments/assets/1d864a3e-f160-4880-9f99-5a8901bc52f4)
+
 ### Propósito:
 Controla el movimiento de un servo motor conectado al Arduino.
 
@@ -607,6 +640,8 @@ Controla el movimiento de un servo motor conectado al Arduino.
 ---
 
 ## **5. Modelo: ControlVehículo**
+
+![imagen](https://github.com/user-attachments/assets/f03feb96-e053-4586-9cd0-87521719e39c)
 
 ### Propósito:
 Controla el movimiento del robot en una trayectoria, utilizando los subsistemas de cinemática directa e inversa, control de ruedas y odometría.
@@ -628,6 +663,8 @@ Controla el movimiento del robot en una trayectoria, utilizando los subsistemas 
 
 ## **6. Modelo: EvitaParedes**
 
+![imagen](https://github.com/user-attachments/assets/dd608995-1b76-4c5b-a967-6235e5784ebf)
+
 ### Propósito:
 Permite al robot detectar y evitar paredes utilizando sensores de proximidad.
 
@@ -647,6 +684,8 @@ Permite al robot detectar y evitar paredes utilizando sensores de proximidad.
 ---
 
 ## **7. Modelo: PulsoMotores**
+
+![imagen](https://github.com/user-attachments/assets/398ecabf-b877-4bf5-921d-159a2a809d45)
 
 ### Propósito:
 Simula un escenario donde los motores reciben pulsos de velocidad predefinidos.
@@ -669,6 +708,8 @@ Simula un escenario donde los motores reciben pulsos de velocidad predefinidos.
 
 ## **8. Modelo: RampaMotores**
 
+![imagen](https://github.com/user-attachments/assets/de709838-29d1-417e-a480-48f16d763e8d)
+
 ### Propósito:
 Simula un escenario donde los motores reciben una rampa de velocidad.
 
@@ -686,6 +727,8 @@ Simula un escenario donde los motores reciben una rampa de velocidad.
 ---
 
 ## **9. Modelo: TrayectoriaObstáculos**
+
+![imagen](https://github.com/user-attachments/assets/31536d4a-c59c-4a74-bd94-f5cf685a96e8)
 
 ### Propósito:
 Permite al robot seguir una trayectoria predeterminada mientras evita obstáculos detectados en su camino.
@@ -707,31 +750,7 @@ Este modelo combina las capacidades de navegación y detección de obstáculos. 
 
 ## **10. Modelo: TrayectoriaPurePursuit**
 
-### Propósito:
-Implementa el algoritmo Pure Pursuit para que el robot siga una serie de puntos en el espacio de manera eficiente y precisa.
-
-### Descripción:
-Este modelo utiliza el algoritmo Pure Pursuit para calcular las velocidades lineales y angulares necesarias para alcanzar cada punto en una trayectoria predefinida. Es ideal para navegación en interiores o en trayectorias complejas. La integración con la odometría asegura una representación precisa de la trayectoria.
-
-### Componentes clave:
-- Subsistemas: `MCI`, `MCD`, `Odómetria`, `PieroControladoV`.
-- Algoritmo Pure Pursuit.
-- Bloques de visualización para graficar la trayectoria.
-
-### Funcionamiento:
-1. Se introducen los waypoints que definen la trayectoria deseada.
-2. El algoritmo calcula las velocidades lineales y angulares necesarias en cada instante.
-3. El robot ajusta su posición para alcanzar cada waypoint, mientras la odometría registra y visualiza el recorrido real.
-
----
-
-# Wiki del Proyecto PIERO: Modelos Avanzados en Simulink
-
-Este documento detalla los modelos avanzados en Simulink desarrollados para el robot PIERO. Estos modelos abarcan sistemas complejos de control y navegación, centrándose en cálculos de trayectorias y algoritmos más sofisticados para tareas específicas.
-
----
-
-## **11. Modelo: Trayectoria Pure Pursuit**
+![imagen](https://github.com/user-attachments/assets/f2a617ce-c6b2-4c74-b6fc-e29710ddc351)
 
 ### Propósito:
 El objetivo de este modelo es implementar el algoritmo Pure Pursuit para permitir que el robot siga una serie de puntos predefinidos en un espacio bidimensional.
@@ -755,6 +774,8 @@ El objetivo de este modelo es implementar el algoritmo Pure Pursuit para permiti
 
 ## **12. Modelo: Trayectoria StateFlow**
 
+![imagen](https://github.com/user-attachments/assets/6ada9e4d-227a-4e70-bf7e-1f72f3444f0b)
+
 ### Propósito:
 Permite al robot seguir una trayectoria compleja definida por estados y transiciones, utilizando un enfoque basado en diagramas StateFlow.
 
@@ -776,6 +797,8 @@ Permite al robot seguir una trayectoria compleja definida por estados y transici
 
 ## **13. Modelo: Trayectoria StateFlowO**
 
+![imagen](https://github.com/user-attachments/assets/3a65a681-6124-4fe3-be7f-3555cf9fef7f)
+
 ### Propósito:
 Controlar la orientación del robot mientras sigue una trayectoria mediante un controlador PID integrado con StateFlow.
 
@@ -796,6 +819,8 @@ Controlar la orientación del robot mientras sigue una trayectoria mediante un c
 ---
 
 ## **14. Modelo: TrayectoriaVW**
+
+![imagen](https://github.com/user-attachments/assets/64c2bd2f-189c-4c79-b3f5-12785e0f29b6)
 
 ### Propósito:
 Simula el seguimiento de una trayectoria utilizando un parámetro de velocidad lineal (v) y velocidad angular (w) como entrada.
@@ -825,29 +850,29 @@ README:
 
 A continuación se detallan las tareas a documentar en el proyecto, junto con el grado de consecución grupal y la experiencia personal individual:
 
-1. [Estudio de la plataforma robótica móvil PIERO, I/O y navegación reactiva básica en Simulink sobre Arduino]
-   - **Nota Grupal:** 9.5
+1. [Estudio de la plataforma robótica móvil PIERO, I/O y navegación reactiva básica en Simulink sobre Arduino](Hardware/Documentacion.md)
+   - **Nota Grupal:** 10
 
-2. [Lectura de los codificadores y funciones de programación de bajo nivel en Simulink (sfunction)]
+2. [Lectura de los codificadores y funciones de programación de bajo nivel en Simulink (sfunction)](Documentación/5.Encoders.md)
    - **Nota Grupal:** 9
 
-3. [Identificación y simulación de los sistemas motor, comunicaciones serie y generador de señales en Simulink]
+3. [Identificación y simulación de los sistemas motor, comunicaciones serie y generador de señales en Simulink](Documentación/4.EvitarObstáculos.md)
    - **Nota Grupal:** 9
 
-4. [Ajuste de los controladores de velocidad de PIERO]
-   - **Nota Grupal:** 8
+4. [Ajuste de los controladores de velocidad de PIERO](Documentación/6.FunciónTransferencia.md)
+   - **Nota Grupal:** 7.5
 
-5. [Modelado cinemático con control de orientación]
+5. [Modelado cinemático con control de orientación](link_al_repositorio/tarea5.md)
    - **Nota Grupal:** 6
 
-6. [Control de trayectorias con señales de relés y diagramas de estados]
+6. [Control de trayectorias con señales de relés y diagramas de estados](Documentación/8.SeñalRele.md)
    - **Nota Grupal:** 7
 
-7. [Seguimiento de trayectorias con persecución pura y programación con mfunction]
+7. [Seguimiento de trayectorias con persecución pura y programación con mfunction](Documentación/7.ModeloCinamáticoOrientación.md)
    - **Nota Grupal:** 8.5
 
-8. [Seguimiento de trayectorias de aceleración limitada con evitación de obstáculos]
-   - **Nota grupal Grupal:** 6
+8. [Seguimiento de trayectorias de aceleración limitada con evitación de obstáculos](link_al_repositorio/tarea8.md)
+   - **Nota grupal Grupal:** 4
 
-9. [Elementos adicionales realizados (Proyecto opcional puntúa de 0 a 2 puntos globales)]
+9. [Elementos adicionales realizados (Proyecto opcional puntúa de 0 a 2 puntos globales)](link_al_repositorio/tarea9.md)
    - **Nota grupal Grupal:** x
