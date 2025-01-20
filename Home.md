@@ -715,11 +715,6 @@ Permite al robot detectar y evitar paredes utilizando sensores de proximidad.
 1. Los sensores detectan la proximidad de una pared.
 2. Los LEDs indican una advertencia.
 3. El controlador ajusta las señales a los motores para evitar la colisión.
-
-Vídeo prueba:
-
-
-
 ---
 
 ## **7. Modelo: PulsoMotores**
@@ -785,6 +780,10 @@ Este modelo combina las capacidades de navegación y detección de obstáculos. 
 3. Se ajustan las velocidades de las ruedas para rodear el obstáculo.
 4. La nueva trayectoria se registra y se grafica en tiempo real.
 
+La máquina de estados usada es la siguiente:
+
+![imagen](https://github.com/user-attachments/assets/18b670be-7f86-41f8-a9bd-19f433b98379)
+
 ---
 
 ## **10. Modelo: TrayectoriaPurePursuit**
@@ -809,6 +808,10 @@ El objetivo de este modelo es implementar el algoritmo Pure Pursuit para permiti
 - Bloques: `Waypoints`, `MCI`, `PieroControladoV`, `MCD`, `Odometría`.
 - Salida visual: Gráfico XY.
 
+También hay un modelo con el mismo objetivo al descrito pero usando una función de Matlab. Adjunto foto:
+
+![imagen](https://github.com/user-attachments/assets/fddd392e-ebbe-48da-a82d-d49f6f8c6fa0)
+ 
 ---
 
 ## **12. Modelo: Trayectoria StateFlow**
@@ -832,6 +835,9 @@ Permite al robot seguir una trayectoria compleja definida por estados y transici
 - Subsistemas: `StateFlow`, `MCI`, `PieroControladoV`, `MCD`, `Odometría`.
 - Salida: Gráfico XY y orientación.
 
+La máquina de estados está vinculada con las dimensiones de nuestro laboratorio, y es la siguiente: 
+
+![imagen](https://github.com/user-attachments/assets/e5fdbef3-0090-42eb-9ca5-5eea8a6f83fd)
 ---
 
 ## **13. Modelo: Trayectoria StateFlowO**
@@ -893,13 +899,13 @@ A continuación se detallan las tareas a documentar en el proyecto, junto con el
    - **Nota Grupal:** 10
 
 2. [Lectura de los codificadores y funciones de programación de bajo nivel en Simulink (sfunction)]
-   - **Nota Grupal:** 9
+   - **Nota Grupal:** 8.5
 
 3. [Identificación y simulación de los sistemas motor, comunicaciones serie y generador de señales en Simulink]
-   - **Nota Grupal:** 9
+   - **Nota Grupal:** 8
 
 4. [Ajuste de los controladores de velocidad de PIERO]
-   - **Nota Grupal:** 7.5
+   - **Nota Grupal:** 8
 
 5. [Modelado cinemático con control de orientación]
    - **Nota Grupal:** 6
@@ -908,7 +914,7 @@ A continuación se detallan las tareas a documentar en el proyecto, junto con el
    - **Nota Grupal:** 7
 
 7. [Seguimiento de trayectorias con persecución pura y programación con mfunction]
-   - **Nota Grupal:** 8.5
+   - **Nota Grupal:** 3.5
 
 8. [Seguimiento de trayectorias de aceleración limitada con evitación de obstáculos]
    - **Nota grupal Grupal:** 4
