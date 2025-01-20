@@ -788,7 +788,7 @@ La máquina de estados usada es la siguiente:
 
 ## **10. Modelo: TrayectoriaPurePursuit**
 
-![imagen](https://github.com/user-attachments/assets/f2a617ce-c6b2-4c74-b6fc-e29710ddc351)
+![imagen](https://github.com/user-attachments/assets/68ccf9d7-3880-4d47-8a13-f2a9f7432b0f)
 
 ### Propósito:
 El objetivo de este modelo es implementar el algoritmo Pure Pursuit para permitir que el robot siga una serie de puntos predefinidos en un espacio bidimensional.
