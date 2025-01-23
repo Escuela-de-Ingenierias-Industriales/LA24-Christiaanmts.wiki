@@ -24,6 +24,10 @@ Este subsistema implementa dos controladores PID (uno para cada motor) que ajust
 1. La velocidad deseada es comparada con la velocidad actual de cada motor (en el modelo ControlBC, explicado posteriormente).
 2. El error se procesa a través de los controladores PID, generando la señal PWM necesaria para ajustar la velocidad (en el modelo Piero, explicado posteriormente).
 
+Los controladores PID quedan configurados de la siguiente manera: 
+![imagen](https://github.com/user-attachments/assets/330d6306-1ff0-4ca6-b8af-fa99fbbe4500)
+![imagen](https://github.com/user-attachments/assets/978fe990-c06b-4a08-9ee7-7bac78d8370c)
+
 ---
 
 ## **2. Subsistema: Matriz Cinemática Directa (MCD)**
