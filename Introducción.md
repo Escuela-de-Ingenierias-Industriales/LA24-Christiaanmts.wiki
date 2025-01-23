@@ -112,52 +112,6 @@ Para lograr estos objetivos, utilizaremos dicha placa como controlador principal
 
 ### Presentación 9 de enero de 2025
 
-## **2. Modelo: ControlBA**
-
-![imagen](https://github.com/user-attachments/assets/8d9b9d0c-1452-4f6f-8d4d-f6c4efbe9a1f)
-
-### Propósito:
-Controla el robot mediante el subsistema `controladorBA`, que transforma una referencia de velocidad en señales PWM.
-
-### Descripción:
-- Utiliza referencias de velocidad (ejemplo: [-0.105, 0.105] m/s).
-- Transforma las referencias en señales PWM utilizando el subsistema `controladorBA`.
-- Simula el comportamiento del robot mediante `PieroHw`.
-
-### Componentes clave:
-- Subsistemas: `controladorBA` y `PieroHw`.
-
-### Funcionamiento:
-1. La referencia de velocidad se introduce al sistema.
-2. Se genera el PWM necesario para que el robot alcance la velocidad deseada.
-3. El comportamiento del robot es simulado.
-
----
-
-## **3. Modelo: ControlBC**
-
-![imagen](https://github.com/user-attachments/assets/2a5a53a0-06c7-4c87-82e5-37ccffd2e7eb)
-
-### Propósito:
-Implementa un control PID básico utilizando el subsistema `BCcontroler` para ajustar la velocidad del robot.
-
-### Descripción:
-- Ajusta la velocidad en base a una referencia.
-- Utiliza el subsistema `BCcontroler` para calcular el PWM.
-- Simula el movimiento con el subsistema `Piero`.
-
-### Componentes clave:
-- Subsistemas: `BCcontroler` y `Piero`.
-
-### Funcionamiento:
-1. La referencia de velocidad se compara con la velocidad actual.
-2. El controlador PID ajusta el PWM.
-3. El robot alcanza la velocidad deseada y se simula el comportamiento.
-
-![imagen](https://github.com/user-attachments/assets/c5a31a3e-2be1-447e-9e88-fd38447257d0)
-
----
-
 ## **4. Modelo: ControlServo**
 
 ![imagen](https://github.com/user-attachments/assets/1d864a3e-f160-4880-9f99-5a8901bc52f4)
