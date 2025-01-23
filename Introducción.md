@@ -112,28 +112,6 @@ Para lograr estos objetivos, utilizaremos dicha placa como controlador principal
 
 ### Presentación 9 de enero de 2025
 
-## **4. Modelo: ControlServo**
-
-![imagen](https://github.com/user-attachments/assets/1d864a3e-f160-4880-9f99-5a8901bc52f4)
-
-### Propósito:
-Controla el movimiento de un servo motor conectado al Arduino.
-
-### Descripción:
-- Envía un ángulo deseado (ejemplo: 90 grados) al servo.
-- Utiliza el bloque `Servo Write` para enviar el comando.
-
-### Componentes clave:
-- Entrada de ángulo (90 grados).
-- Bloque Arduino `Servo Write`.
-
-### Funcionamiento:
-1. Se introduce el ángulo deseado.
-2. El comando se envía al servo motor.
-3. El servo motor se posiciona en el ángulo especificado.
-
----
-
 ## **5. Modelo: ControlVehículo**
 
 ![imagen](https://github.com/user-attachments/assets/f03feb96-e053-4586-9cd0-87521719e39c)
@@ -153,8 +131,6 @@ Controla el movimiento del robot en una trayectoria, utilizando los subsistemas 
 1. Se introduce una velocidad deseada (lineal y angular).
 2. Los subsistemas calculan las velocidades de las ruedas y controlan el movimiento.
 3. La odometría se registra y se grafica la posición del robot.
-
----
 
 ## **6. Modelo: EvitaParedes**
 
