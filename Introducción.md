@@ -112,26 +112,6 @@ Para lograr estos objetivos, utilizaremos dicha placa como controlador principal
 
 ### Presentación 9 de enero de 2025
 
-## **5. Modelo: ControlVehículo**
-
-![imagen](https://github.com/user-attachments/assets/f03feb96-e053-4586-9cd0-87521719e39c)
-
-### Propósito:
-Controla el movimiento del robot en una trayectoria, utilizando los subsistemas de cinemática directa e inversa, control de ruedas y odometría.
-
-### Descripción:
-- Calcula velocidades de ruedas (vi, vd) a partir de velocidades deseadas (v, w).
-- Controla las ruedas usando `PieroControladoV`.
-- Monitorea la odometría del robot para graficar la trayectoria en XY.
-
-### Componentes clave:
-- Subsistemas: `MCI`, `PieroControladoV`, `MCD`, `Odómetria`.
-
-### Funcionamiento:
-1. Se introduce una velocidad deseada (lineal y angular).
-2. Los subsistemas calculan las velocidades de las ruedas y controlan el movimiento.
-3. La odometría se registra y se grafica la posición del robot.
-
 ## **6. Modelo: EvitaParedes**
 
 ![imagen](https://github.com/user-attachments/assets/dd608995-1b76-4c5b-a967-6235e5784ebf)
