@@ -60,8 +60,6 @@ El desarrollo del robot PIERO responde a la necesidad de crear sistemas intelige
 5. **Integración con Arduino y MATLAB SIMULINK**:
    La programación del robot se realiza a través de MATLAB SIMULINK, permitiendo diseñar modelos de control avanzados que son cargados directamente en la placa Arduino Mega 2560.
 
-
-
 # CMRSegIndiv
 Aquí podrás encontrar el desarrollo semanal llevado a cabo para el funcionamiento del robor PIERO en la asignatura de Laboratorio de Robótica de la Universidad de Málaga. En este archivo README propio de GitHub encontrarás la planificación semanal establecida por Don Antonio José Muñoz Ramírez.
 Nuestro objetivo consiste en construir un robot utilizando un Arduino Mega 2560 con la capacidad de salir de una habitación siguiendo una ruta específica.
@@ -111,29 +109,6 @@ Para lograr estos objetivos, utilizaremos dicha placa como controlador principal
 - [ ] Tarea 5: Seguimiento de trayectorias con persecución pura (Pure Pursuit)
 
 ### Presentación 9 de enero de 2025
-
-## **7. Modelo: PulsoMotores**
-
-![imagen](https://github.com/user-attachments/assets/398ecabf-b877-4bf5-921d-159a2a809d45)
-
-### Propósito:
-Simula un escenario donde los motores reciben pulsos de velocidad predefinidos.
-
-### Descripción:
-- Utiliza una señal de entrada predefinida (`EscenarioRampa`).
-- Genera pulsos para los motores.
-- Mide la respuesta de los motores.
-
-### Componentes clave:
-- Subsistema: `PieroHw`.
-- Escenario predefinido.
-
-### Funcionamiento:
-1. Se envía un pulso de señal al motor.
-2. Se mide la velocidad de respuesta del motor.
-3. Los resultados se visualizan.
-
----
 
 ## **8. Modelo: RampaMotores**
 
