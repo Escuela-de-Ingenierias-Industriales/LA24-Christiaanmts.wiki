@@ -52,10 +52,10 @@ La matriz usada es:
 [-1/d   1/d  ]
 ```
 Donde:
-- d es la distancia entre las ruedas.
+- d es la distancia entre las ruedas (En mi caso, d es igual a 17,5 cm (distancia rueda-rueda)).
 Esta matriz transforma las velocidades de las ruedas en velocidades del robot.
 
-En mi caso, d es igual a 17,5 cm (distancia rueda-rueda).
+
 ---
 
 ## **3. Subsistema: Matriz Cinemática Inversa (MCI)**
@@ -81,9 +81,8 @@ La matriz usada es:
 [  1    d/2 ]
 ```
 Donde:
-- d es la distancia entre las ruedas.
+- d es la distancia entre las ruedas (En mi caso, d es igual a 17,5 cm (distancia rueda-rueda)).
 
-En mi caso, d es igual a 17,5 cm (distancia rueda-rueda).
 ---
 
 ## **4. Subsistema: Odometría**
