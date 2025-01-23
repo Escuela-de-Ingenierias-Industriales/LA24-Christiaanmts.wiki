@@ -145,6 +145,7 @@ Transforma la velocidad deseada en valores PWM utilizando tablas de búsqueda (l
   - Señales PWM para cada motor.
 - **Bloques principales:**
   - Tablas de búsqueda (1-D Lookup Table).
+![imagen](https://github.com/user-attachments/assets/903d0d33-c1ec-460b-8869-1a25eedf5464)
 
 ### Funcionamiento:
 Las tablas convierten directamente la velocidad deseada en el valor PWM necesario para alcanzarla.
