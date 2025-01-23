@@ -154,7 +154,7 @@ Las tablas convierten directamente la velocidad deseada en el valor PWM necesari
 
 ## **7. Subsistema: Encoders y Cálculo de Distancia (encoders_distancia)**
 
-![imagen](https://github.com/user-attachments/assets/d524c1ed-796a-4be1-8c1c-5efed12707fa)
+![imagen](https://github.com/user-attachments/assets/dd1426a4-da31-4766-a0bc-1a1ec613448c)
 
 ### Descripción:
 Convierte las señales de los encoders en una medida de distancia recorrida por cada rueda.
@@ -176,6 +176,7 @@ Para obtener la resolución de nuestro encoder debemos dar una vuelta a nuestra 
 ![imagen](https://github.com/user-attachments/assets/d18d0457-11fc-4813-b36d-6bc870a17a35)
 
 Luego, la resolución del encoder es igual a 3943/2 = 1971.5. Por tanto, nuestra ganancia queda: 
+
 ![imagen](https://github.com/user-attachments/assets/cbf80792-5da3-47bd-b62a-aefa9a843c8a)
 
 2. Esta distancia se utiliza posteriormente para calcular la velocidad y la odometría.
