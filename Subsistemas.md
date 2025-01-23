@@ -172,13 +172,19 @@ Convierte las señales de los encoders en una medida de distancia recorrida por 
    ```
    Distancia = Ticks * (2 * π * Radio de la rueda) / Resolución del encoder
    ```
+Para obtener la resolución de nuestro encoder debemos dar una vuelta a nuestra rueda y ver lo que aparece en nuestro display. En mi caso, he dado 2 vueltas para una mayor precisión, obteniendo la siguiente salida por display:
+![imagen](https://github.com/user-attachments/assets/d18d0457-11fc-4813-b36d-6bc870a17a35)
+
+Luego, la resolución del encoder es igual a 3943/2 = 1971.5. Por tanto, nuestra ganancia queda: 
+![imagen](https://github.com/user-attachments/assets/cbf80792-5da3-47bd-b62a-aefa9a843c8a)
+
 2. Esta distancia se utiliza posteriormente para calcular la velocidad y la odometría.
 
 ---
 
 ## **8. Subsistema: Encoders y Velocidad (encoders_velocidad)**
 
-![imagen](https://github.com/user-attachments/assets/59ad2083-6ba2-4ecc-a8a0-8f8d09f14b08)
+![imagen](https://github.com/user-attachments/assets/9accdf8e-a3b3-4690-b8bf-953a365d5cf1)
 
 ### Descripción:
 Con este subsistema calculo la velocidad de cada rueda a partir de las señales de los encoders.
