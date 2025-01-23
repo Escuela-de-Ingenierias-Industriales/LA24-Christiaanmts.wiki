@@ -110,26 +110,6 @@ Para lograr estos objetivos, utilizaremos dicha placa como controlador principal
 
 ### Presentación 9 de enero de 2025
 
-## **8. Modelo: RampaMotores**
-
-![imagen](https://github.com/user-attachments/assets/de709838-29d1-417e-a480-48f16d763e8d)
-
-### Propósito:
-Simula un escenario donde los motores reciben una rampa de velocidad.
-
-### Descripción:
-- Genera una rampa de PWM.
-- Observa el comportamiento del robot mediante `PieroHw`.
-
-### Componentes clave:
-- Subsistema: `PieroHw`.
-
-### Funcionamiento:
-1. Se introduce una rampa de PWM al motor.
-2. La velocidad resultante del robot se mide y visualiza.
-
----
-
 ## **9. Modelo: TrayectoriaObstáculos**
 
 ![imagen](https://github.com/user-attachments/assets/31536d4a-c59c-4a74-bd94-f5cf685a96e8)
