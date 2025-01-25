@@ -15,3 +15,5 @@ Controla el movimiento del robot en una trayectoria, utilizando los subsistemas 
 1. Se introduce una velocidad deseada (lineal y angular).
 2. Los subsistemas calculan las velocidades de las ruedas y controlan el movimiento.
 3. La odometría se registra y se grafica la posición del robot.
+
+![ControlVehiculo Simulación](https://github.com/user-attachments/assets/d784e8a0-5e8b-49c0-a32a-8ac246490bd2)
