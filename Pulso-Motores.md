@@ -5,6 +5,8 @@ Simula un escenario donde los motores reciben pulsos de velocidad predefinidos.
 
 ### Descripción:
 - Utiliza una señal de entrada predefinida (`EscenarioRampa`).
+![PulsoMotores Gráfico](https://github.com/user-attachments/assets/23283f07-85c9-4901-99d6-a104e36cedc6)
+
 - Genera pulsos para los motores.
 - Mide la respuesta de los motores.
 
@@ -16,5 +18,6 @@ Simula un escenario donde los motores reciben pulsos de velocidad predefinidos.
 1. Se envía un pulso de señal al motor.
 2. Se mide la velocidad de respuesta del motor.
 3. Los resultados se visualizan.
+![PulsoMotores Simulación](https://github.com/user-attachments/assets/ed0c0334-95f8-4155-be1e-5139dd552dfd)
 
 ---
