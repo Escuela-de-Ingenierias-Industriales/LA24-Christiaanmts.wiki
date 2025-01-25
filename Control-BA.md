@@ -15,3 +15,5 @@ Controla el robot mediante el subsistema `controladorBA`, que transforma una ref
 1. La referencia de velocidad se introduce al sistema.
 2. Se genera el PWM necesario para que el robot alcance la velocidad deseada.
 3. El comportamiento del robot es simulado.
+
+![ControlBA Simulación](https://github.com/user-attachments/assets/ad7b8ab6-1369-4255-80d6-28b6dcd551a5)
