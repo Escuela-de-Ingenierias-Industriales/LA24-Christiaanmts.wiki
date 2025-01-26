@@ -1,4 +1,4 @@
-![imagen](https://github.com/user-attachments/assets/398ecabf-b877-4bf5-921d-159a2a809d45)
+![imagen](https://github.com/user-attachments/assets/e1a10aa4-c0d4-47b7-a45f-f43aa0d1e35b)
 
 ### Propósito:
 Simula un escenario donde los motores reciben pulsos de velocidad predefinidos.
