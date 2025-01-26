@@ -17,3 +17,5 @@ Controla el robot mediante el subsistema `controladorBA`, que transforma una ref
 3. El comportamiento del robot es simulado.
 
 ![ControlBA Simulación](https://github.com/user-attachments/assets/ad7b8ab6-1369-4255-80d6-28b6dcd551a5)
+
+[![Video](https://img.youtube.com/vi/DNIkqLlox_o/0.jpg)](https://youtube.com/shorts/DNIkqLlox_o)
