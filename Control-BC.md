@@ -18,4 +18,5 @@ Implementa un control PID básico utilizando el subsistema `BCcontroler` para aj
 
 ![imagen](https://github.com/user-attachments/assets/c5a31a3e-2be1-447e-9e88-fd38447257d0)
 
-https://youtube.com/shorts/DNIkqLlox_o
+[![Video](https://img.youtube.com/vi/DNIkqLlox_o/0.jpg)](https://youtube.com/shorts/DNIkqLlox_o)
+
