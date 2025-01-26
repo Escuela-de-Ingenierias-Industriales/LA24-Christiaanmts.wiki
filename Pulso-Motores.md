@@ -20,4 +20,4 @@ Simula un escenario donde los motores reciben pulsos de velocidad predefinidos.
 3. Los resultados se visualizan.
 ![PulsoMotores Simulación](https://github.com/user-attachments/assets/ed0c0334-95f8-4155-be1e-5139dd552dfd)
 
----
+[![Video](https://img.youtube.com/vi/bltgl24aANg/0.jpg)](https://youtube.com/shorts/bltgl24aANg)
