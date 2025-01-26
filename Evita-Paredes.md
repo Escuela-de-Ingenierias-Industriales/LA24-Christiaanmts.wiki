@@ -21,4 +21,4 @@ Permite al robot detectar y evitar paredes utilizando sensores de proximidad.
 
 ![EvitaParedes Simulación](https://github.com/user-attachments/assets/ad02ec63-0eef-4a5c-8992-69145a96efdd)
 
-[![Video](https://img.youtube.com/vi/g82DI2hTY2E/0.jpg)](https://youtube.com/shorts/g82DI2hTY2E)
+[[![Video](https://img.youtube.com/vi/g82DI2hTY2E/0.jpg)](https://youtube.com/shorts/g82DI2hTY2E)](https://youtube.com/shorts/ZuCDbxOPd1U)
