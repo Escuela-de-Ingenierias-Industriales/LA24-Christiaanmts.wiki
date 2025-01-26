@@ -17,3 +17,5 @@ Implementa un control PID básico utilizando el subsistema `BCcontroler` para aj
 3. El robot alcanza la velocidad deseada y se simula el comportamiento.
 
 ![imagen](https://github.com/user-attachments/assets/c5a31a3e-2be1-447e-9e88-fd38447257d0)
+
+https://youtube.com/shorts/DNIkqLlox_o
