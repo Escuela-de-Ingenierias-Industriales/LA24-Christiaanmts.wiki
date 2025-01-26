@@ -1,4 +1,4 @@
-![imagen](https://github.com/user-attachments/assets/de709838-29d1-417e-a480-48f16d763e8d)
+![imagen](https://github.com/user-attachments/assets/116a8cd4-2ae3-4717-a622-f8210661da87)
 
 ### Propósito:
 Simula un escenario donde los motores reciben una rampa de velocidad.
