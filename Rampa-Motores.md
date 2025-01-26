@@ -17,4 +17,4 @@ Simula un escenario donde los motores reciben una rampa de velocidad.
 2. La velocidad resultante del robot se mide y visualiza.
 ![RampaMotores Simulación](https://github.com/user-attachments/assets/15f7a748-4cf7-4e00-a082-ea50854ec270)
 
----
+[![Video](https://img.youtube.com/vi/IFoFYAEa89I/0.jpg)](https://youtube.com/shorts/IFoFYAEa89I)
