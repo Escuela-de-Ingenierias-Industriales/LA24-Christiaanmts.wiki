@@ -11,6 +11,8 @@ Este modelo combina las capacidades de navegación y detección de obstáculos. 
 - Bloques de decisión para ajustar velocidades.
 
 ### Funcionamiento:
+![TrayectoriaObstaculos Simulación](https://github.com/user-attachments/assets/2640f703-adf6-4c5c-b8ba-2df40fc748da)
+
 1. El robot sigue una trayectoria definida por puntos.
 2. Los sensores detectan obstáculos a una distancia específica.
 3. Se ajustan las velocidades de las ruedas para rodear el obstáculo.
