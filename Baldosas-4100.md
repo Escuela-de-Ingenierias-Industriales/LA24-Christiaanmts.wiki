@@ -24,3 +24,5 @@ Este modelo permite que el robot recorra una distancia de 4,1 metros, lo que cor
 Una vez visto el recorrido, cargo el sistema en mi placa Arduino y echo a andar a mi robot. Adjunto vídeo:
 
 [![Video](https://img.youtube.com/vi/AbO4il6EM5E/0.jpg)](https://youtube.com/shorts/AbO4il6EM5E)
+
+He de destacar que he configurado el switch para que cuando los encoders de distancia superen la distancia indicada (4,1 metros), el robot se pare (se ve en la entrada superior al bloque switch). Sin embargo, para un motor, pero el otro no. No entiendo la razón por la que ocurre este hecho.
