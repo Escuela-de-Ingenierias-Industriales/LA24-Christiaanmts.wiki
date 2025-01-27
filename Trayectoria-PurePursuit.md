@@ -10,9 +10,12 @@ El objetivo de este modelo es implementar el algoritmo Pure Pursuit para permiti
 - La cinemática directa (`MCD`) permite monitorear el movimiento del robot y calcular su posición mediante el subsistema de odometría.
 
 ### Funcionamiento:
+![PurePursuitS SImulación](https://github.com/user-attachments/assets/44158d5f-4e8f-4dd8-861d-abc426439197)
+
 1. El algoritmo Pure Pursuit toma como entrada la posición actual del robot y los puntos deseados.
 2. Calcula las velocidades necesarias para minimizar el error entre la posición actual y el objetivo inmediato.
 3. La posición y trayectoria del robot se grafican en el bloque `XY Graph` para visualización.
+![XY Graph PurePursuitS](https://github.com/user-attachments/assets/72d11db3-de17-4933-964d-202dedf9f2ca)
 
 ### Componentes clave:
 - Bloques: `Waypoints`, `MCI`, `PieroControladoV`, `MCD`, `Odometría`.
