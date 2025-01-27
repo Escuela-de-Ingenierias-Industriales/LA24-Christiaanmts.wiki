@@ -15,4 +15,12 @@ Este modelo permite que el robot recorra una distancia de 4,1 metros, lo que cor
 ### Funcionamiento:
 1. El robot comienza a moverse.
 2. La distancia recorrida se mide continuamente.
-3. Cuando la distancia supera los 4,1 metros, los motores se detienen.
+3. Cuando la distancia supera los 4,1 metros, los motores se detienen. Como las baldosas de mi casa miden 41 cm cada uno, tendría que recorrer 10 baldosas para llegar a los 4,1 metros que tenemos como límite en nuestro switch. Adjunto foto de la baldosa, y vídeo del recorrido que debe hacer mi robot:
+
+![WhatsApp Image 2025-01-27 at 12 39 46](https://github.com/user-attachments/assets/51f324bc-a2b3-45de-a789-36200fc919d2)
+
+[![Video](https://img.youtube.com/vi/l6nk3wvIrVg/0.jpg)](https://youtube.com/shorts/l6nk3wvIrVg)
+
+Una vez visto el recorrido, cargo el sistema en mi placa Arduino y echo a andar a mi robot. Adjunto vídeo:
+
+[![Video](https://img.youtube.com/vi/AbO4il6EM5E/0.jpg)](https://youtube.com/shorts/AbO4il6EM5E)
