@@ -20,4 +20,5 @@ Controla el movimiento del robot en una trayectoria, utilizando los subsistemas 
 
 ![ControlVehiculo Simulación](https://github.com/user-attachments/assets/4655702f-b9a6-4277-9b1d-97b0dd5fea6d)
 
-[![Video](https://img.youtube.com/vi/c0NiLwVhUh4/0.jpg)](https://youtube.com/shorts/c0NiLwVhUh4)
+[![Video](https://img.youtube.com/vi/wAxlcbBkZiQ/0.jpg)](https://youtube.com/shorts/wAxlcbBkZiQ)
+
