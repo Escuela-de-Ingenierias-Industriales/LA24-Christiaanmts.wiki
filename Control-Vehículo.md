@@ -16,6 +16,8 @@ Controla el movimiento del robot en una trayectoria, utilizando los subsistemas 
 2. Los subsistemas calculan las velocidades de las ruedas y controlan el movimiento.
 3. La odometría se registra y se grafica la posición del robot.
 
-![ControlVehiculo Simulación](https://github.com/user-attachments/assets/d784e8a0-5e8b-49c0-a32a-8ac246490bd2)
+![XY Graph ControlVehiculo](https://github.com/user-attachments/assets/5814a0ab-aa3b-4de7-a9a8-a373963de379)
+
+![ControlVehiculo Simulación](https://github.com/user-attachments/assets/4655702f-b9a6-4277-9b1d-97b0dd5fea6d)
 
 [![Video](https://img.youtube.com/vi/c0NiLwVhUh4/0.jpg)](https://youtube.com/shorts/c0NiLwVhUh4)
