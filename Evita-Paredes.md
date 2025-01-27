@@ -3,7 +3,9 @@
 ### Propósito:
 Permite al robot detectar y evitar paredes utilizando sensores de proximidad.
 
+Señalización
 ![Señalización (evitaparedes)](https://github.com/user-attachments/assets/ecf36440-1e5c-493a-bb91-402b62c97776)
+Controlador
 ![Controlador (evitaparedes)](https://github.com/user-attachments/assets/8fc323c3-6c07-40d2-b75c-9b8ad02dda36)
 
 ### Descripción:
