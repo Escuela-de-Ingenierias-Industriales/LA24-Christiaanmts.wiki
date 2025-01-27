@@ -6,6 +6,8 @@ Simula un escenario donde los motores reciben una rampa de velocidad.
 ### Descripción:
 - Genera una rampa de PWM.
 ![RampaMotores Gráfico](https://github.com/user-attachments/assets/dfe2a9b5-26c4-4d41-8dcf-735ed98d018b)
+En el Scope lo vemos así:
+![imagen](https://github.com/user-attachments/assets/a827bf28-0a22-4000-add0-9740ae4e65ae)
 
 - Observa el comportamiento del robot mediante `PieroHw`.
 
