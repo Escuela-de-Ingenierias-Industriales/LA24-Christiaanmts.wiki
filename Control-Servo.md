@@ -38,4 +38,4 @@ Este sistema genera una señal que oscila continuamente entre -90° y 90°, perm
 5. La salida del **Integrator** es desplazada por **+90** para adaptarla al rango **0-180°** y luego convertida a **uint8**.
 6. El **Arduino Servo Write** recibe la señal procesada y mueve el servo en un barrido continuo.
 
-
+[![Video](https://img.youtube.com/vi/pk4Ck1S9i6c/0.jpg)](https://youtube.com/shorts/pk4Ck1S9i6c)
