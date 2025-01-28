@@ -38,12 +38,4 @@ Este sistema genera una señal que oscila continuamente entre -90° y 90°, perm
 5. La salida del **Integrator** es desplazada por **+90** para adaptarla al rango **0-180°** y luego convertida a **uint8**.
 6. El **Arduino Servo Write** recibe la señal procesada y mueve el servo en un barrido continuo.
 
-## Resultado esperado
-✅ El servo oscilará continuamente entre **0° y 180°**, cubriendo toda la parte frontal del robot sin detenerse.  
-✅ La dirección cambiará automáticamente al alcanzar los límites, generando un **barrido estable y repetitivo**.  
-
-## Notas adicionales
-- Este sistema se basa en un **control en lazo abierto**, por lo que el servo **no recibe feedback** sobre su posición.
-- Si el servo no realiza el barrido correctamente, verificar los valores de los bloques **Compare To Constant** y la salida del **Switch**.
-- Es posible ajustar la velocidad del barrido modificando la pendiente (**90** o **-90**) en el **Switch**.
 
