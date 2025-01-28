@@ -5,7 +5,9 @@ V2:
 ![imagen](https://github.com/user-attachments/assets/b8949e4c-480b-49ce-8d9f-a90f93af4eb0)
 W2:
 ![imagen](https://github.com/user-attachments/assets/dee9605b-a015-4bb5-9edf-c3d210eb0bec)
-
+Estas escenas representan la evolución de la velocidad lineal y angular en el tiempo, de modo que al finalizar se debe de haber completado la trayectoria deseada.
+![imagen](https://github.com/user-attachments/assets/0d70b5d2-e346-4b9e-884f-808f02aa4a38)
+Podemos ver que la trayectoria es correcta y acorde con lo esperado. Además, podemos ver que los giros se realizan de forma consistente y no existen oscilaciones, por lo que parece un buen método para el control de trayectorias. Como único inconveniente podemos encontrar la dificultad de realizar los escenarios para trayectorias más complejas, pero los resultados, por lo general, son bastante buenos.
 ### Propósito:
 Simula el seguimiento de una trayectoria utilizando un parámetro de velocidad lineal (v) y velocidad angular (w) como entrada.
 
