@@ -1,7 +1,10 @@
 ![imagen](https://github.com/user-attachments/assets/2a5a53a0-06c7-4c87-82e5-37ccffd2e7eb)
 
 ### Propósito:
-Implementa un control PID básico utilizando el subsistema `BCcontroler` para ajustar la velocidad del robot.
+Implementa un control PID básico utilizando el subsistema `BCcontroler` para ajustar la velocidad del robot. Para ello haremos uso de la herramienta PID Tunner para conseguir los parámetros de cada PID obteniendo el siguiente resultado para la rueda izquierda y derecha respectivamente: 
+![imagen](https://github.com/user-attachments/assets/266f5c98-c2f0-43ed-b943-1506616f24f4)
+![imagen](https://github.com/user-attachments/assets/49e0c5ec-5861-42f1-9221-9c6bcd097620)
+
 
 ### Descripción:
 - Ajusta la velocidad en base a una referencia.
