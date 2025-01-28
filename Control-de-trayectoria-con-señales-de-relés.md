@@ -6,8 +6,8 @@ V2:
 
 ![imagen](https://github.com/user-attachments/assets/b8949e4c-480b-49ce-8d9f-a90f93af4eb0)
 
-
 W2:
+
 ![imagen](https://github.com/user-attachments/assets/dee9605b-a015-4bb5-9edf-c3d210eb0bec)
 
 Estas escenas representan la evolución de la velocidad lineal y angular en el tiempo, de modo que al finalizar se debe de haber completado la trayectoria deseada.
