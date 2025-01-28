@@ -1,6 +1,7 @@
 ![imagen](https://github.com/user-attachments/assets/7481ed15-a4d2-45b4-b6e0-d3c8288fd1eb)
 
 Este modelo se basa en el modelo cinemático estudiado con anterioridad, pero en vez de añadir unas velocidades constantes se establece una trayectoria utilizando la herramienta Signal Editor para crear escenarios. Podemos ver que existen 2 tipos de escenarios, en mi caso usaré V2 y W2, que son los específicos de mi casa. Estos escenarios tienen la siguiente forma: 
+
 V2:
 ![imagen](https://github.com/user-attachments/assets/b8949e4c-480b-49ce-8d9f-a90f93af4eb0)
 W2:
