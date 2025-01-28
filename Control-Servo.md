@@ -1,4 +1,3 @@
-# Control Servo
 ![imagen](https://github.com/user-attachments/assets/fcb686fd-e8b2-41b5-8590-e8cb76883021)
 
 
