@@ -4,6 +4,7 @@ Como podemos ver. la base de nuestro sistema resulta ser del modelo cinemático 
 ![imagen](https://github.com/user-attachments/assets/84c2b0e9-5e6f-487b-8f3c-9ddc2de73d34)
 
 Como podemos ver, se establecen los estados necesarios para realizar correctamente los giros y los avances en la trayectoria, respetando las distancias. Para comprobar su funcionamiento realizaremos una simulación para ver los resultados:
+
 ![imagen](https://github.com/user-attachments/assets/ea9eee5d-c465-4843-a980-7e13cb1c03f7)
 
 Podemos ver como los resultados no son buenos. Esto se debe a que la orientación no se realiza correctamente al no existir realimentación en el sistema. Por ello, mejoraremos este modelo añadiendo control de orientación (modelo Trayectoria StateFlowO).
@@ -24,7 +25,7 @@ Permite al robot seguir una trayectoria compleja definida por estados y transici
 - Subsistemas: `StateFlow`, `MCI`, `PieroControladoV`, `MCD`, `Odometría`.
 - Salida: Gráfico XY y orientación.
 
-La máquina de estados está vinculada con las dimensiones de nuestro laboratorio, y es la siguiente: 
+También tenemos otra máquina de estados que está vinculada con las dimensiones de nuestro laboratorio, y es la siguiente: 
 
 ![imagen](https://github.com/user-attachments/assets/e5fdbef3-0090-42eb-9ca5-5eea8a6f83fd)
 ---
