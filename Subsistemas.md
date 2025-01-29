@@ -135,6 +135,13 @@ Las constantes de transferencia modelan la relación entre el PWM de entrada y l
 
 ![imagen](https://github.com/user-attachments/assets/54396aef-f750-4566-b753-8b102b876675)
 
+Este es un subsistema que utiliza la información obtenida en el ensayo con la rampa para poder crear una LUT para cada rueda. El objetivo es que, sea cual sea la entrada en metros/segundo, se pueda conseguir un dato fiable de PWM que posteriormente conllevará que nuestro Piero se mueva a la velocidad deseada. La LUT creada para la rueda izquierda es la siguiente:
+
+![imagen](https://github.com/user-attachments/assets/64e24b29-0544-4ff4-a681-53340ed70d1b)
+
+Se procederá de manera idéntica para la rueda derecha. 
+Al final de la explicación adjuntaremos un vídeo para validar su funcionamiento.
+
 ### Descripción:
 Transforma la velocidad deseada en valores PWM utilizando tablas de búsqueda (lookup tables).
 
