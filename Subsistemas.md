@@ -280,6 +280,11 @@ Con este subsistema leo los datos de los sensores analógicos para detectar obst
 2. Los datos de los sensores se combinan para identificar la posición y distancia de los obstáculos.
 3. Utilizo esta información en tiempo real para ajustar el movimiento del robot y evitar colisiones.
 
+## **12. Piero Controlado velocidad**
+
+![imagen](https://github.com/user-attachments/assets/26ec8062-60e0-4815-a598-69f8d42a8c84)
+
+Este subsistema es bastante parecido al modelo de Bucle cerrado analizado en otra de las páginas de esta wiki. La función de este subsistema es convertir las velocidades lineales recibida de cada rueda en movimiento de las ruedas para su movimiento, por lo que la salida será en metros/segundo. Se añade un bloque memory para retener el valor de la señal de entrada del tiempo anterior para realizar la realimentación del sistema.
 ---
 
 Con esto, completo la descripción de los subsistemas del proyecto PIERO en Simulink, asegurándome de detallar cómo cada componente contribuye al control y la funcionalidad del robot en su totalidad.
