@@ -62,4 +62,3 @@ Los resultados obtenidos son los que aparecen a continuación:
 Se observa que el seguimiento de la trayectoria se realice correctamente, aunque existen un gran número de errores en la orientación de Piero.
 
 Podemos finalizar diciendo que este método no es recomendable ya que no es capaz de realizar un buen seguimiento de la trayectoria cuando existen waypoints que se encuentran a distancias menores de los anteriores, y aunque no existieran, el error en orientación es demasiado grande como para considerarlo un buen método.
----
