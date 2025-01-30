@@ -29,7 +29,23 @@ Comenzaremos a estimar las funciones de transferencia para la rueda izquierda. U
 
 La siguiente función de transferencia tendrá 2 polos y ningún cero, obteniéndose la siguiente estimación:
 
+![imagen](https://github.com/user-attachments/assets/ac3a5624-b4a5-403a-b48b-ec73cf64addb)
 
+Por último crearé una función de transferencia de un polo y ningún cero, cuya estimación es:
+
+![imagen](https://github.com/user-attachments/assets/582ffd28-c6cd-43c6-9961-245233135c11)
+
+Para la elección de la función de transferencia con la que me voy a quedar, analizo la salida con cada función:
+
+![imagen](https://github.com/user-attachments/assets/36c29cee-051c-4328-9da5-4d97aac383bd)
+
+Si hacemos zoom en las zonas de subida y de bajada, podremos determinar con qué función quedarnos. Teniendo en cuenta que esta función de transferencia será parte de un sistema mayor, la mejor idea es no incluir ceros ya que el sistema de por sí los irá incluyendo. Además, la respuesta es mejor con 2 polos que con uno, por lo que la función de transferencia utilizada será la que tiene 2 polos y ningún cero.
+
+Para la rueda derecha se procede de manera análoga, obteniendo el siguiente modelo de salida:
+
+![imagen](https://github.com/user-attachments/assets/915b702f-58d8-4676-8667-2a1d8fb137d1)
+
+Razonando de la misma manera que con la rueda izquierda, podemos concluir que la mejor función de transferencia es la que tiene 2 polos y ningún cero. El siguiente paso será pasar estas funciones de transferencia al modelo de Simulink
 - Genera pulsos para los motores.
 - Mide la respuesta de los motores.
 
