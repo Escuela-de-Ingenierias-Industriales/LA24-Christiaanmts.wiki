@@ -1,5 +1,18 @@
-![imagen](https://github.com/user-attachments/assets/31536d4a-c59c-4a74-bd94-f5cf685a96e8)
+![imagen](https://github.com/user-attachments/assets/0e250282-cc1d-405a-83c2-82366aeabc98)
 
+Como podemos ver, este modelo se basa en el seguimiento de una trayectoria usando persecución pura que ya hemos visto en otra página de esta wiki. El modelo se cimienta en el uso del bloque Pure Pursuit para el seguimiento de la trayectoria junto con el modelo cinemático de Piero. Además, se incluye un diagrama de estados y su correspondiente lógica para evitar obstáculos de forma correcta.
+
+Antes de analizar el diagrama de estados, hay que destacar que este modelo utiliza el subsistema sensores para recibir información de la distancia más cercana a un obstáculo. También se utiliza un timer para que comience la detección de distancias a los 2 segundos de comenzar la trayectoria, para evitar errores en la inicialización del modelo. Analicemos, ahora sí, el diagrama de estados: 
+
+![imagen](https://github.com/user-attachments/assets/b8c37a6b-c814-4815-8504-ed0c7578bd85)
+
+Este diagrama de estados es bastante sencillo. La idea es que según donde se encuentre el obstáculo, se realizará el giro hacia la izquierda o a la derecha, según corresponda. Es importante tener en cuenta que si nos encontramos un obstáculo de frente, el giro que se realizará será de 90 grados para poder salir de ahí y volver a la trayectoria cuanto antes.
+
+Para comprobar el correcto funcionamiento de este modelo, como tiene en cuenta la distancia captada por los sensores, será necesario implementarlo en hardware y visualizarlo en directo. El resultado puede verse en el siguiente vídeo: 
+
+
+
+ 
 ### Propósito:
 Permite al robot seguir una trayectoria predeterminada mientras evita obstáculos detectados en su camino.
 
