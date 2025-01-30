@@ -115,6 +115,11 @@ Calcula la posición y orientación del robot (x, y, θ) utilizando las velocida
 
 ![imagen](https://github.com/user-attachments/assets/94a68323-5a0f-40b2-9626-2dee6ed34476)
 
+Este subsistema contiene la función de transferencia correspondiente a la rueda izquierda y derecha respectivamente para poder realizar simulaciones sin tener que realizar implementación hardware. Con todo esto, podemos crear el subsistema Piero, que tiene la siguiente forma:
+
+![imagen](https://github.com/user-attachments/assets/92f2be61-0784-49fa-b552-314ffb3c223d)
+
+La idea de este subsistema es que Simulink es capaz de elegir entre PieroModel o PieroHw según queramos realizar la simulación conectando al hardware o prescindiendo de él, y obtendremos el mismo resultado. 
 ### Descripción:
 Simula el comportamiento dinámico del robot basado en las funciones de transferencia de los motores.
 
