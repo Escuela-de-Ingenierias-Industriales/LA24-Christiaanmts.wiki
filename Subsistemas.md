@@ -284,6 +284,7 @@ Con este subsistema leo los datos de los sensores analógicos para detectar obst
 
 ![imagen](https://github.com/user-attachments/assets/26ec8062-60e0-4815-a598-69f8d42a8c84)
 
+
 Este subsistema es bastante parecido al modelo de Bucle cerrado analizado en otra de las páginas de esta wiki. La función de este subsistema es convertir las velocidades lineales recibida de cada rueda en movimiento de las ruedas para su movimiento, por lo que la salida será en metros/segundo. Se añade un bloque memory para retener el valor de la señal de entrada del tiempo anterior para realizar la realimentación del sistema.
 ---
 
